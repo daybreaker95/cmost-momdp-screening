@@ -1,0 +1,213 @@
+{
+ "curves": {
+  "aiim_e1b_lam0.001189_deaths": [
+   {
+    "it": 0,
+    "pool_persons": 200000,
+    "colos_per_person": 3.75662,
+    "crc_death_per_100k": 804.0,
+    "crc_death_se": 16.573070526208078,
+    "realised_cost": 0.012432387668785539,
+    "optimism_gap": 0.005534591351495133
+   },
+   {
+    "it": 1,
+    "pool_persons": 400000,
+    "colos_per_person": 4.16828,
+    "crc_death_per_100k": 740.0,
+    "crc_death_se": 29.529646120466825,
+    "realised_cost": 0.012320963944688648,
+    "optimism_gap": 0.0044107155004803784
+   },
+   {
+    "it": 2,
+    "pool_persons": 600000,
+    "colos_per_person": 3.91822,
+    "crc_death_per_100k": 810.0,
+    "crc_death_se": 33.166247903554,
+    "realised_cost": 0.01261596913123537,
+    "optimism_gap": 0.004345252432988422
+   },
+   {
+    "it": 3,
+    "pool_persons": 800000,
+    "colos_per_person": 4.23722,
+    "crc_death_per_100k": 725.0,
+    "crc_death_se": 12.26104943849968,
+    "realised_cost": 0.01242116150903721,
+    "optimism_gap": 0.0032816747453495772
+   },
+   {
+    "it": 4,
+    "pool_persons": 1000000,
+    "colos_per_person": 3.327,
+    "crc_death_per_100k": 847.0,
+    "crc_death_se": 35.45419580247166,
+    "realised_cost": 0.012212091118489445,
+    "optimism_gap": 0.0021585187493256934
+   },
+   {
+    "it": 5,
+    "pool_persons": 1200000,
+    "colos_per_person": 2.94186,
+    "crc_death_per_100k": 873.0,
+    "crc_death_se": 20.615528128088318,
+    "realised_cost": 0.012098790920644888,
+    "optimism_gap": 0.0024580719536372916
+   },
+   {
+    "it": 6,
+    "pool_persons": 1400000,
+    "colos_per_person": 3.1169,
+    "crc_death_per_100k": 818.0,
+    "crc_death_se": 28.867513459481263,
+    "realised_cost": 0.012017954123746568,
+    "optimism_gap": 0.0017673044492928884
+   }
+  ],
+  "aiim_e1b_lam0.001561_deaths": [
+   {
+    "it": 0,
+    "pool_persons": 1600000,
+    "colos_per_person": 2.75952,
+    "crc_death_per_100k": 844.0,
+    "crc_death_se": 43.48179695765423,
+    "realised_cost": 0.012920092261601032,
+    "optimism_gap": 0.0025213329866437973
+   },
+   {
+    "it": 1,
+    "pool_persons": 1800000,
+    "colos_per_person": 3.34729,
+    "crc_death_per_100k": 801.9999999999999,
+    "crc_death_se": 35.87013613950559,
+    "realised_cost": 0.013181375634499143,
+    "optimism_gap": 0.0019568941154120834
+   },
+   {
+    "it": 2,
+    "pool_persons": 2000000,
+    "colos_per_person": 2.61617,
+    "crc_death_per_100k": 946.0,
+    "crc_death_se": 40.5791407827552,
+    "realised_cost": 0.013176245331056491,
+    "optimism_gap": 0.00147218694793819
+   },
+   {
+    "it": 3,
+    "pool_persons": 2200000,
+    "colos_per_person": 2.87744,
+    "crc_death_per_100k": 923.0,
+    "crc_death_se": 32.715949219506584,
+    "realised_cost": 0.01356169849094329,
+    "optimism_gap": 0.002419619665862913
+   },
+   {
+    "it": 4,
+    "pool_persons": 2400000,
+    "colos_per_person": 3.44164,
+    "crc_death_per_100k": 793.0,
+    "crc_death_se": 26.095976701399785,
+    "realised_cost": 0.013231936585631604,
+    "optimism_gap": 0.0014377175901213405
+   },
+   {
+    "it": 5,
+    "pool_persons": 2600000,
+    "colos_per_person": 3.27072,
+    "crc_death_per_100k": 826.0,
+    "crc_death_se": 39.07258203224694,
+    "realised_cost": 0.013293270949414506,
+    "optimism_gap": 0.0017021546673005993
+   },
+   {
+    "it": 6,
+    "pool_persons": 2800000,
+    "colos_per_person": 3.53718,
+    "crc_death_per_100k": 816.0000000000001,
+    "crc_death_se": 28.6123516451666,
+    "realised_cost": 0.013597137761501626,
+    "optimism_gap": 0.0015338427400390462
+   }
+  ],
+  "aiim_e1b_lam0.00205_deaths": [
+   {
+    "it": 0,
+    "pool_persons": 3000000,
+    "colos_per_person": 3.03656,
+    "crc_death_per_100k": 899.9999999999999,
+    "crc_death_se": 16.24807680927192,
+    "realised_cost": 0.014898469701762715,
+    "optimism_gap": 0.0012513198879096667
+   },
+   {
+    "it": 1,
+    "pool_persons": 3200000,
+    "colos_per_person": 2.27328,
+    "crc_death_per_100k": 1013.0,
+    "crc_death_se": 23.459184413217184,
+    "realised_cost": 0.014576286234755619,
+    "optimism_gap": 0.0016362939244665056
+   },
+   {
+    "it": 2,
+    "pool_persons": 3400000,
+    "colos_per_person": 2.49638,
+    "crc_death_per_100k": 902.0,
+    "crc_death_se": 42.910760111344295,
+    "realised_cost": 0.013907085886553306,
+    "optimism_gap": 0.00045940053852628476
+   },
+   {
+    "it": 3,
+    "pool_persons": 3600000,
+    "colos_per_person": 2.22855,
+    "crc_death_per_100k": 1052.0,
+    "crc_death_se": 37.91217922163448,
+    "realised_cost": 0.014626924319480785,
+    "optimism_gap": 0.001498326599260854
+   },
+   {
+    "it": 4,
+    "pool_persons": 3800000,
+    "colos_per_person": 2.79045,
+    "crc_death_per_100k": 963.0,
+    "crc_death_se": 18.859126879754182,
+    "realised_cost": 0.014622633011462844,
+    "optimism_gap": 0.0015104094839344523
+   },
+   {
+    "it": 5,
+    "pool_persons": 4000000,
+    "colos_per_person": 2.538,
+    "crc_death_per_100k": 899.9999999999999,
+    "crc_death_se": 25.455844122715682,
+    "realised_cost": 0.014222458537278496,
+    "optimism_gap": 0.001115230480482926
+   },
+   {
+    "it": 6,
+    "pool_persons": 4200000,
+    "colos_per_person": 2.6135,
+    "crc_death_per_100k": 880.0,
+    "crc_death_se": 29.43920288775949,
+    "realised_cost": 0.014392446779014367,
+    "optimism_gap": 0.001276842971185124
+   }
+  ]
+ },
+ "finals": {
+  "0.001189": {
+   "path": "cmost_rl/results/policies/aiim_e1b_lam0.001189_deaths_final_it0.npz",
+   "pool_persons": 4200000
+  },
+  "0.001561": {
+   "path": "cmost_rl/results/policies/aiim_e1b_lam0.001561_deaths_final_it0.npz",
+   "pool_persons": 4200000
+  },
+  "0.00205": {
+   "path": "cmost_rl/results/policies/aiim_e1b_lam0.00205_deaths_final_it0.npz",
+   "pool_persons": 4200000
+  }
+ }
+}

@@ -1,0 +1,2494 @@
+{
+ "n_chunks": 20,
+ "n_per_arm": 1000000,
+ "seeds": "evaluation (engine_runner.BASE_SEED + 1000 i)",
+ "chunk_seeds": [
+  20261600,
+  20262600,
+  20263600,
+  20264600,
+  20265600,
+  20266600,
+  20267600,
+  20268600,
+  20269600,
+  20270600,
+  20271600,
+  20272600,
+  20273600,
+  20274600,
+  20275600,
+  20276600,
+  20277600,
+  20278600,
+  20279600,
+  20280600
+ ],
+ "missing_arms_dropped": [],
+ "table4": {
+  "none": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 1887.0000000000002,
+   "comp_death_per_100k": 0.6,
+   "incidence_per_100k": 4556.3,
+   "screen_detected_per_100k": 0.0,
+   "symptom_detected_per_100k": 4707.900000000001,
+   "colos_per_person": 0.0,
+   "policy_colos_per_person": 0.0,
+   "total_colos_per_person": 0.049477,
+   "life_years_from40": 37.404549,
+   "cost_per_person": 2748.9224035,
+   "crc_death_se": 15.003508361643114,
+   "incidence_se": 20.7548472461381,
+   "colos_se": 0.0,
+   "life_years_se": 0.010920389763142533,
+   "comp_death_se": 0.2102629932151387
+  },
+  "q10y": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 1027.6000000000001,
+   "comp_death_per_100k": 8.1,
+   "incidence_per_100k": 2693.9,
+   "screen_detected_per_100k": 511.59999999999997,
+   "symptom_detected_per_100k": 2263.2,
+   "colos_per_person": 2.574497,
+   "policy_colos_per_person": 2.574497,
+   "total_colos_per_person": 2.598293,
+   "life_years_from40": 37.53381,
+   "cost_per_person": 4634.98187225,
+   "crc_death_se": 8.52315730972483,
+   "incidence_se": 15.44257614178207,
+   "colos_se": 0.0006698550903779671,
+   "life_years_se": 0.013269550383054312,
+   "deaths_averted_per_100k": 859.4000000000001,
+   "cases_averted_per_100k": 1862.4,
+   "death_reduction_pct": 45.5431902490726,
+   "incidence_reduction_pct": 40.87527160195773,
+   "deaths_averted_per_1000_colos": 3.3381277973911025,
+   "cases_averted_per_1000_colos": 7.2340344541089,
+   "lyg_per_1000": 129.26099999999963,
+   "comp_death_se": 0.9000000000000001
+  },
+  "bestfixed_q10y_54_64_74": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 981.3000000000001,
+   "comp_death_per_100k": 7.3999999999999995,
+   "incidence_per_100k": 2616.6,
+   "screen_detected_per_100k": 596.1,
+   "symptom_detected_per_100k": 2115.6,
+   "colos_per_person": 2.442697,
+   "policy_colos_per_person": 2.442697,
+   "total_colos_per_person": 2.464996,
+   "life_years_from40": 37.527012,
+   "cost_per_person": 4481.98189375,
+   "crc_death_se": 9.745471282925,
+   "incidence_se": 18.179282598317066,
+   "colos_se": 0.0009491373091281022,
+   "life_years_se": 0.014787274998955524,
+   "deaths_averted_per_100k": 905.7000000000002,
+   "cases_averted_per_100k": 1939.7000000000003,
+   "death_reduction_pct": 47.99682034976153,
+   "incidence_reduction_pct": 42.57182362882163,
+   "deaths_averted_per_1000_colos": 3.7077869256809177,
+   "cases_averted_per_1000_colos": 7.9408129620661105,
+   "lyg_per_1000": 122.46299999999621,
+   "comp_death_se": 0.8091581069885311
+  },
+  "dp_death_lam0.001561_q10y": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 899.4,
+   "comp_death_per_100k": 8.299999999999999,
+   "incidence_per_100k": 2511.0,
+   "screen_detected_per_100k": 630.6,
+   "symptom_detected_per_100k": 1959.8999999999999,
+   "colos_per_person": 2.287524,
+   "policy_colos_per_person": 2.287524,
+   "total_colos_per_person": 2.308208,
+   "life_years_from40": 37.504779,
+   "cost_per_person": 4267.84124975,
+   "crc_death_se": 10.00431485857345,
+   "incidence_se": 15.042746109880197,
+   "colos_se": 0.0013862023851629972,
+   "life_years_se": 0.010206841923564566,
+   "deaths_averted_per_100k": 987.6000000000003,
+   "cases_averted_per_100k": 2045.3000000000002,
+   "death_reduction_pct": 52.337042925278226,
+   "incidence_reduction_pct": 44.889493668107896,
+   "deaths_averted_per_1000_colos": 4.317331752584892,
+   "cases_averted_per_1000_colos": 8.941108377442163,
+   "lyg_per_1000": 100.22999999999627,
+   "comp_death_se": 0.6847973192274137
+  },
+  "dp_inc_lam0.005125_q10y": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 919.0999999999999,
+   "comp_death_per_100k": 7.2,
+   "incidence_per_100k": 2473.0,
+   "screen_detected_per_100k": 524.5,
+   "symptom_detected_per_100k": 2021.2999999999997,
+   "colos_per_person": 2.164072,
+   "policy_colos_per_person": 2.164072,
+   "total_colos_per_person": 2.18535,
+   "life_years_from40": 37.5196,
+   "cost_per_person": 4092.4254205,
+   "crc_death_se": 11.996030045065131,
+   "incidence_se": 19.793938466106233,
+   "colos_se": 0.0012220546977163324,
+   "life_years_se": 0.013107128795550909,
+   "deaths_averted_per_100k": 967.9000000000003,
+   "cases_averted_per_100k": 2083.3,
+   "death_reduction_pct": 51.29305776364601,
+   "incidence_reduction_pct": 45.72350372012379,
+   "deaths_averted_per_1000_colos": 4.47258686402301,
+   "cases_averted_per_1000_colos": 9.626759183613116,
+   "lyg_per_1000": 115.05099999999402,
+   "comp_death_se": 0.8258966419340223
+  },
+  "rule_52_10_5_3_3": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 854.8,
+   "comp_death_per_100k": 9.2,
+   "incidence_per_100k": 2355.5,
+   "screen_detected_per_100k": 594.7,
+   "symptom_detected_per_100k": 1828.5,
+   "colos_per_person": 2.889914,
+   "policy_colos_per_person": 2.889914,
+   "total_colos_per_person": 2.909184,
+   "life_years_from40": 37.526485,
+   "cost_per_person": 4865.1889355,
+   "crc_death_se": 9.452819128370344,
+   "incidence_se": 17.506014004215505,
+   "colos_se": 0.0016399885108711824,
+   "life_years_se": 0.01250838345186747,
+   "deaths_averted_per_100k": 1032.2000000000003,
+   "cases_averted_per_100k": 2200.8,
+   "death_reduction_pct": 54.700582935877065,
+   "incidence_reduction_pct": 48.30235059148871,
+   "deaths_averted_per_1000_colos": 3.571732584429849,
+   "cases_averted_per_1000_colos": 7.615451532467749,
+   "lyg_per_1000": 121.93599999999805,
+   "comp_death_se": 0.9558683018733888
+  },
+  "q5y": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 789.6,
+   "comp_death_per_100k": 15.899999999999999,
+   "incidence_per_100k": 2233.9,
+   "screen_detected_per_100k": 749.8000000000001,
+   "symptom_detected_per_100k": 1552.5,
+   "colos_per_person": 4.984243,
+   "policy_colos_per_person": 4.984243,
+   "total_colos_per_person": 5.000582,
+   "life_years_from40": 37.559885,
+   "cost_per_person": 7240.22180225,
+   "crc_death_se": 9.841480419230898,
+   "incidence_se": 12.449032936442556,
+   "colos_se": 0.001628578505129084,
+   "life_years_se": 0.01256381821572947,
+   "deaths_averted_per_100k": 1097.4,
+   "cases_averted_per_100k": 2322.4,
+   "death_reduction_pct": 58.15580286168522,
+   "incidence_reduction_pct": 50.97118275793955,
+   "deaths_averted_per_1000_colos": 2.2017385588945007,
+   "cases_averted_per_1000_colos": 4.659483897554754,
+   "lyg_per_1000": 155.33599999999836,
+   "comp_death_se": 1.5524174696260022
+  },
+  "bestfixed_q5y_48_54_60_66_72_78": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 721.6,
+   "comp_death_per_100k": 15.100000000000001,
+   "incidence_per_100k": 2131.8,
+   "screen_detected_per_100k": 794.1,
+   "symptom_detected_per_100k": 1397.4,
+   "colos_per_person": 4.879551,
+   "policy_colos_per_person": 4.879551,
+   "total_colos_per_person": 4.894339,
+   "life_years_from40": 37.555067,
+   "cost_per_person": 7060.935961,
+   "crc_death_se": 7.573638491504597,
+   "incidence_se": 15.511557660423135,
+   "colos_se": 0.001992450210696675,
+   "life_years_se": 0.016748488652947133,
+   "deaths_averted_per_100k": 1165.4,
+   "cases_averted_per_100k": 2424.5,
+   "death_reduction_pct": 61.75940646528882,
+   "incidence_reduction_pct": 53.212036081908565,
+   "deaths_averted_per_1000_colos": 2.3883345004489147,
+   "cases_averted_per_1000_colos": 4.9686948655726715,
+   "lyg_per_1000": 150.51799999999815,
+   "comp_death_se": 1.2352285107154102
+  },
+  "dp_death_lam0.00069_q5y": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 681.4,
+   "comp_death_per_100k": 17.4,
+   "incidence_per_100k": 2048.1,
+   "screen_detected_per_100k": 764.6,
+   "symptom_detected_per_100k": 1338.6000000000001,
+   "colos_per_person": 4.581369,
+   "policy_colos_per_person": 4.581369,
+   "total_colos_per_person": 4.595489,
+   "life_years_from40": 37.546689,
+   "cost_per_person": 6698.46629525,
+   "crc_death_se": 7.388611435673717,
+   "incidence_se": 14.983130865286995,
+   "colos_se": 0.002186050259450177,
+   "life_years_se": 0.012600921058649598,
+   "deaths_averted_per_100k": 1205.6000000000004,
+   "cases_averted_per_100k": 2508.2000000000003,
+   "death_reduction_pct": 63.88977212506625,
+   "incidence_reduction_pct": 55.04905295963831,
+   "deaths_averted_per_1000_colos": 2.6315278249798273,
+   "cases_averted_per_1000_colos": 5.474782755984076,
+   "lyg_per_1000": 142.1399999999977,
+   "comp_death_se": 1.3541359645642366
+  },
+  "dp_inc_lam0.001724_q5y": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 665.2,
+   "comp_death_per_100k": 17.8,
+   "incidence_per_100k": 1995.6999999999998,
+   "screen_detected_per_100k": 730.3,
+   "symptom_detected_per_100k": 1309.2,
+   "colos_per_person": 5.149808,
+   "policy_colos_per_person": 5.149808,
+   "total_colos_per_person": 5.163634,
+   "life_years_from40": 37.560037,
+   "cost_per_person": 7334.2284365,
+   "crc_death_se": 7.639785061732671,
+   "incidence_se": 13.836850113108532,
+   "colos_se": 0.002278566677818142,
+   "life_years_se": 0.010441787835927516,
+   "deaths_averted_per_100k": 1221.8000000000002,
+   "cases_averted_per_100k": 2560.6000000000004,
+   "death_reduction_pct": 64.74827768945416,
+   "incidence_reduction_pct": 56.199108926102326,
+   "deaths_averted_per_1000_colos": 2.3725156355343735,
+   "cases_averted_per_1000_colos": 4.972224207193745,
+   "lyg_per_1000": 155.4879999999983,
+   "comp_death_se": 1.2388449629010334
+  },
+  "dp_death_lam0.001561_obsclass": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 842.7,
+   "comp_death_per_100k": 7.3999999999999995,
+   "incidence_per_100k": 2312.6,
+   "screen_detected_per_100k": 484.8,
+   "symptom_detected_per_100k": 1876.3999999999999,
+   "colos_per_person": 1.663459,
+   "policy_colos_per_person": 1.663459,
+   "total_colos_per_person": 1.683285,
+   "life_years_from40": 37.523452,
+   "cost_per_person": 3418.637058,
+   "crc_death_se": 8.686680669429004,
+   "incidence_se": 13.887593857752847,
+   "colos_se": 0.0023397964261425526,
+   "life_years_se": 0.014256801841115609,
+   "deaths_averted_per_100k": 1044.3000000000002,
+   "cases_averted_per_100k": 2243.7000000000003,
+   "death_reduction_pct": 55.34181240063593,
+   "incidence_reduction_pct": 49.243904044948756,
+   "deaths_averted_per_1000_colos": 6.277882412491082,
+   "cases_averted_per_1000_colos": 13.488159311410742,
+   "lyg_per_1000": 118.90299999999598,
+   "comp_death_se": 0.9635460822563593
+  },
+  "q10y_surv": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 880.8,
+   "comp_death_per_100k": 10.1,
+   "incidence_per_100k": 2371.7,
+   "screen_detected_per_100k": 529.1,
+   "symptom_detected_per_100k": 1905.7,
+   "colos_per_person": 2.946219,
+   "policy_colos_per_person": 2.946219,
+   "total_colos_per_person": 2.966296,
+   "life_years_from40": 37.543176,
+   "cost_per_person": 4937.09977625,
+   "crc_death_se": 9.723980125117707,
+   "incidence_se": 16.83872416719709,
+   "colos_se": 0.0011851719617622415,
+   "life_years_se": 0.009176579755006567,
+   "deaths_averted_per_100k": 1006.2000000000003,
+   "cases_averted_per_100k": 2184.6000000000004,
+   "death_reduction_pct": 53.3227344992051,
+   "incidence_reduction_pct": 47.94679893773457,
+   "deaths_averted_per_1000_colos": 3.415224733802885,
+   "cases_averted_per_1000_colos": 7.414927403563687,
+   "lyg_per_1000": 138.6269999999996,
+   "comp_death_se": 1.041001542038395
+  },
+  "dp_death_lam0.001189_surv": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 817.2,
+   "comp_death_per_100k": 10.0,
+   "incidence_per_100k": 2300.0,
+   "screen_detected_per_100k": 661.4,
+   "symptom_detected_per_100k": 1708.0000000000002,
+   "colos_per_person": 2.874555,
+   "policy_colos_per_person": 2.874555,
+   "total_colos_per_person": 2.892564,
+   "life_years_from40": 37.523065,
+   "cost_per_person": 4840.66890575,
+   "crc_death_se": 8.380930735902785,
+   "incidence_se": 9.951461146352752,
+   "colos_se": 0.0014505823694386784,
+   "life_years_se": 0.010530254445368998,
+   "deaths_averted_per_100k": 1069.8000000000002,
+   "cases_averted_per_100k": 2256.3,
+   "death_reduction_pct": 56.693163751987285,
+   "incidence_reduction_pct": 49.520444220090866,
+   "deaths_averted_per_1000_colos": 3.7216195202387854,
+   "cases_averted_per_1000_colos": 7.849214921961835,
+   "lyg_per_1000": 118.51599999999962,
+   "comp_death_se": 0.7254762501100116
+  },
+  "us_q10y": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 879.9,
+   "comp_death_per_100k": 11.299999999999999,
+   "incidence_per_100k": 2415.1,
+   "screen_detected_per_100k": 621.8,
+   "symptom_detected_per_100k": 1861.0000000000002,
+   "colos_per_person": 3.360531,
+   "policy_colos_per_person": 3.360531,
+   "total_colos_per_person": 3.380147,
+   "life_years_from40": 37.528092,
+   "cost_per_person": 5414.06388625,
+   "crc_death_se": 10.947217863337164,
+   "incidence_se": 16.661000791321662,
+   "colos_se": 0.0010025624800060091,
+   "life_years_se": 0.014708387109687453,
+   "deaths_averted_per_100k": 1007.1000000000003,
+   "cases_averted_per_100k": 2141.2000000000003,
+   "death_reduction_pct": 53.3704292527822,
+   "incidence_reduction_pct": 46.99427166780063,
+   "deaths_averted_per_1000_colos": 2.996847819585655,
+   "cases_averted_per_1000_colos": 6.371612105348828,
+   "lyg_per_1000": 123.54299999999796,
+   "comp_death_se": 1.3398743067522179
+  },
+  "us_q10y_surv": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 819.6999999999999,
+   "comp_death_per_100k": 14.5,
+   "incidence_per_100k": 2269.3,
+   "screen_detected_per_100k": 613.2,
+   "symptom_detected_per_100k": 1715.5,
+   "colos_per_person": 3.577713,
+   "policy_colos_per_person": 3.577713,
+   "total_colos_per_person": 3.595844,
+   "life_years_from40": 37.552501,
+   "cost_per_person": 5605.313342,
+   "crc_death_se": 10.278516173886295,
+   "incidence_se": 18.703377122580658,
+   "colos_se": 0.0013861474631054545,
+   "life_years_se": 0.0189842743495491,
+   "deaths_averted_per_100k": 1067.3000000000002,
+   "cases_averted_per_100k": 2287.0,
+   "death_reduction_pct": 56.56067832538421,
+   "incidence_reduction_pct": 50.194236551587906,
+   "deaths_averted_per_1000_colos": 2.983190658389871,
+   "cases_averted_per_1000_colos": 6.392351762145259,
+   "lyg_per_1000": 147.95199999999653,
+   "comp_death_se": 1.296757088805926
+  },
+  "us_q10y_surv_long": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 824.4,
+   "comp_death_per_100k": 13.6,
+   "incidence_per_100k": 2280.2,
+   "screen_detected_per_100k": 616.2,
+   "symptom_detected_per_100k": 1726.6,
+   "colos_per_person": 3.479078,
+   "policy_colos_per_person": 3.479078,
+   "total_colos_per_person": 3.497265,
+   "life_years_from40": 37.538232,
+   "cost_per_person": 5492.685877,
+   "crc_death_se": 11.136095885854585,
+   "incidence_se": 14.048712246660676,
+   "colos_se": 0.0009695391200272153,
+   "life_years_se": 0.012957244378907651,
+   "deaths_averted_per_100k": 1062.6000000000004,
+   "cases_averted_per_100k": 2276.1000000000004,
+   "death_reduction_pct": 56.31160572337044,
+   "incidence_reduction_pct": 49.955007352457045,
+   "deaths_averted_per_1000_colos": 3.05425747856185,
+   "cases_averted_per_1000_colos": 6.542250561786774,
+   "lyg_per_1000": 133.68299999999778,
+   "comp_death_se": 0.6585470450365074
+  },
+  "dp_death_lam0.00107_us": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 766.1,
+   "comp_death_per_100k": 12.1,
+   "incidence_per_100k": 2236.7000000000003,
+   "screen_detected_per_100k": 690.7,
+   "symptom_detected_per_100k": 1612.9,
+   "colos_per_person": 3.279657,
+   "policy_colos_per_person": 3.279657,
+   "total_colos_per_person": 3.29665,
+   "life_years_from40": 37.533944,
+   "cost_per_person": 5270.7501045,
+   "crc_death_se": 11.27407365782685,
+   "incidence_se": 16.172930600559884,
+   "colos_se": 0.0018575214244000641,
+   "life_years_se": 0.01586359278347758,
+   "deaths_averted_per_100k": 1120.9,
+   "cases_averted_per_100k": 2319.6,
+   "death_reduction_pct": 59.40116587175411,
+   "incidence_reduction_pct": 50.90972938568575,
+   "deaths_averted_per_1000_colos": 3.417735452213448,
+   "cases_averted_per_1000_colos": 7.072690833218229,
+   "lyg_per_1000": 129.39499999999526,
+   "comp_death_se": 1.041001542038395
+  },
+  "dp_death_lam0.00101_us": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 748.6999999999999,
+   "comp_death_per_100k": 11.9,
+   "incidence_per_100k": 2189.8999999999996,
+   "screen_detected_per_100k": 696.9000000000001,
+   "symptom_detected_per_100k": 1553.0,
+   "colos_per_person": 3.65506,
+   "policy_colos_per_person": 3.65506,
+   "total_colos_per_person": 3.671457,
+   "life_years_from40": 37.527808,
+   "cost_per_person": 5679.025631,
+   "crc_death_se": 8.690315238664732,
+   "incidence_se": 17.104308475382823,
+   "colos_se": 0.0015878001995478417,
+   "life_years_se": 0.011331999999999889,
+   "deaths_averted_per_100k": 1138.3000000000002,
+   "cases_averted_per_100k": 2366.4000000000005,
+   "death_reduction_pct": 60.3232644409115,
+   "incidence_reduction_pct": 51.93687860764218,
+   "deaths_averted_per_1000_colos": 3.1143127609396295,
+   "cases_averted_per_1000_colos": 6.474312323190318,
+   "lyg_per_1000": 123.25899999999734,
+   "comp_death_se": 0.8762960326522683
+  }
+ },
+ "table2_rows": [
+  {
+   "label": "No screening",
+   "arm": "none"
+  },
+  {
+   "label": "Fixed 10-yearly (50/60/70)",
+   "arm": "q10y"
+  },
+  {
+   "label": "Best fixed at that volume (54/64/74)",
+   "arm": "bestfixed_q10y_54_64_74"
+  },
+  {
+   "label": "Adaptive, lambda = 0.001561",
+   "arm": "dp_death_lam0.001561_q10y"
+  },
+  {
+   "label": "10-yearly + CMOST surveillance",
+   "arm": "q10y_surv"
+  },
+  {
+   "label": "Adaptive, lambda = 0.001189",
+   "arm": "dp_death_lam0.001189_surv"
+  },
+  {
+   "label": "US programme + USMSTF-2020 surveillance",
+   "arm": "us_q10y_surv"
+  },
+  {
+   "label": "Fixed 5-yearly (50-75)",
+   "arm": "q5y"
+  },
+  {
+   "label": "Best fixed at that volume (48-78, 6-yearly)",
+   "arm": "bestfixed_q5y_48_54_60_66_72_78"
+  },
+  {
+   "label": "Adaptive, lambda = 0.00069",
+   "arm": "dp_death_lam0.00069_q5y"
+  },
+  {
+   "label": "US programme + USMSTF-2020 surveillance, long end (table note)",
+   "arm": "us_q10y_surv_long"
+  }
+ ],
+ "table2": {
+  "none": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 1887.0000000000002,
+   "comp_death_per_100k": 0.6,
+   "incidence_per_100k": 4556.3,
+   "screen_detected_per_100k": 0.0,
+   "symptom_detected_per_100k": 4707.900000000001,
+   "colos_per_person": 0.0,
+   "policy_colos_per_person": 0.0,
+   "total_colos_per_person": 0.049477,
+   "life_years_from40": 37.404549,
+   "cost_per_person": 2748.9224035,
+   "crc_death_se": 15.003508361643114,
+   "incidence_se": 20.7548472461381,
+   "colos_se": 0.0,
+   "life_years_se": 0.010920389763142533,
+   "comp_death_se": 0.2102629932151387
+  },
+  "q10y": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 1027.6000000000001,
+   "comp_death_per_100k": 8.1,
+   "incidence_per_100k": 2693.9,
+   "screen_detected_per_100k": 511.59999999999997,
+   "symptom_detected_per_100k": 2263.2,
+   "colos_per_person": 2.574497,
+   "policy_colos_per_person": 2.574497,
+   "total_colos_per_person": 2.598293,
+   "life_years_from40": 37.53381,
+   "cost_per_person": 4634.98187225,
+   "crc_death_se": 8.52315730972483,
+   "incidence_se": 15.44257614178207,
+   "colos_se": 0.0006698550903779671,
+   "life_years_se": 0.013269550383054312,
+   "deaths_averted_per_100k": 859.4000000000001,
+   "cases_averted_per_100k": 1862.4,
+   "death_reduction_pct": 45.5431902490726,
+   "incidence_reduction_pct": 40.87527160195773,
+   "deaths_averted_per_1000_colos": 3.3381277973911025,
+   "cases_averted_per_1000_colos": 7.2340344541089,
+   "lyg_per_1000": 129.26099999999963,
+   "comp_death_se": 0.9000000000000001
+  },
+  "bestfixed_q10y_54_64_74": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 981.3000000000001,
+   "comp_death_per_100k": 7.3999999999999995,
+   "incidence_per_100k": 2616.6,
+   "screen_detected_per_100k": 596.1,
+   "symptom_detected_per_100k": 2115.6,
+   "colos_per_person": 2.442697,
+   "policy_colos_per_person": 2.442697,
+   "total_colos_per_person": 2.464996,
+   "life_years_from40": 37.527012,
+   "cost_per_person": 4481.98189375,
+   "crc_death_se": 9.745471282925,
+   "incidence_se": 18.179282598317066,
+   "colos_se": 0.0009491373091281022,
+   "life_years_se": 0.014787274998955524,
+   "deaths_averted_per_100k": 905.7000000000002,
+   "cases_averted_per_100k": 1939.7000000000003,
+   "death_reduction_pct": 47.99682034976153,
+   "incidence_reduction_pct": 42.57182362882163,
+   "deaths_averted_per_1000_colos": 3.7077869256809177,
+   "cases_averted_per_1000_colos": 7.9408129620661105,
+   "lyg_per_1000": 122.46299999999621,
+   "comp_death_se": 0.8091581069885311
+  },
+  "dp_death_lam0.001561_q10y": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 899.4,
+   "comp_death_per_100k": 8.299999999999999,
+   "incidence_per_100k": 2511.0,
+   "screen_detected_per_100k": 630.6,
+   "symptom_detected_per_100k": 1959.8999999999999,
+   "colos_per_person": 2.287524,
+   "policy_colos_per_person": 2.287524,
+   "total_colos_per_person": 2.308208,
+   "life_years_from40": 37.504779,
+   "cost_per_person": 4267.84124975,
+   "crc_death_se": 10.00431485857345,
+   "incidence_se": 15.042746109880197,
+   "colos_se": 0.0013862023851629972,
+   "life_years_se": 0.010206841923564566,
+   "deaths_averted_per_100k": 987.6000000000003,
+   "cases_averted_per_100k": 2045.3000000000002,
+   "death_reduction_pct": 52.337042925278226,
+   "incidence_reduction_pct": 44.889493668107896,
+   "deaths_averted_per_1000_colos": 4.317331752584892,
+   "cases_averted_per_1000_colos": 8.941108377442163,
+   "lyg_per_1000": 100.22999999999627,
+   "comp_death_se": 0.6847973192274137
+  },
+  "q10y_surv": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 880.8,
+   "comp_death_per_100k": 10.1,
+   "incidence_per_100k": 2371.7,
+   "screen_detected_per_100k": 529.1,
+   "symptom_detected_per_100k": 1905.7,
+   "colos_per_person": 2.946219,
+   "policy_colos_per_person": 2.946219,
+   "total_colos_per_person": 2.966296,
+   "life_years_from40": 37.543176,
+   "cost_per_person": 4937.09977625,
+   "crc_death_se": 9.723980125117707,
+   "incidence_se": 16.83872416719709,
+   "colos_se": 0.0011851719617622415,
+   "life_years_se": 0.009176579755006567,
+   "deaths_averted_per_100k": 1006.2000000000003,
+   "cases_averted_per_100k": 2184.6000000000004,
+   "death_reduction_pct": 53.3227344992051,
+   "incidence_reduction_pct": 47.94679893773457,
+   "deaths_averted_per_1000_colos": 3.415224733802885,
+   "cases_averted_per_1000_colos": 7.414927403563687,
+   "lyg_per_1000": 138.6269999999996,
+   "comp_death_se": 1.041001542038395
+  },
+  "dp_death_lam0.001189_surv": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 817.2,
+   "comp_death_per_100k": 10.0,
+   "incidence_per_100k": 2300.0,
+   "screen_detected_per_100k": 661.4,
+   "symptom_detected_per_100k": 1708.0000000000002,
+   "colos_per_person": 2.874555,
+   "policy_colos_per_person": 2.874555,
+   "total_colos_per_person": 2.892564,
+   "life_years_from40": 37.523065,
+   "cost_per_person": 4840.66890575,
+   "crc_death_se": 8.380930735902785,
+   "incidence_se": 9.951461146352752,
+   "colos_se": 0.0014505823694386784,
+   "life_years_se": 0.010530254445368998,
+   "deaths_averted_per_100k": 1069.8000000000002,
+   "cases_averted_per_100k": 2256.3,
+   "death_reduction_pct": 56.693163751987285,
+   "incidence_reduction_pct": 49.520444220090866,
+   "deaths_averted_per_1000_colos": 3.7216195202387854,
+   "cases_averted_per_1000_colos": 7.849214921961835,
+   "lyg_per_1000": 118.51599999999962,
+   "comp_death_se": 0.7254762501100116
+  },
+  "us_q10y_surv": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 819.6999999999999,
+   "comp_death_per_100k": 14.5,
+   "incidence_per_100k": 2269.3,
+   "screen_detected_per_100k": 613.2,
+   "symptom_detected_per_100k": 1715.5,
+   "colos_per_person": 3.577713,
+   "policy_colos_per_person": 3.577713,
+   "total_colos_per_person": 3.595844,
+   "life_years_from40": 37.552501,
+   "cost_per_person": 5605.313342,
+   "crc_death_se": 10.278516173886295,
+   "incidence_se": 18.703377122580658,
+   "colos_se": 0.0013861474631054545,
+   "life_years_se": 0.0189842743495491,
+   "deaths_averted_per_100k": 1067.3000000000002,
+   "cases_averted_per_100k": 2287.0,
+   "death_reduction_pct": 56.56067832538421,
+   "incidence_reduction_pct": 50.194236551587906,
+   "deaths_averted_per_1000_colos": 2.983190658389871,
+   "cases_averted_per_1000_colos": 6.392351762145259,
+   "lyg_per_1000": 147.95199999999653,
+   "comp_death_se": 1.296757088805926
+  },
+  "q5y": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 789.6,
+   "comp_death_per_100k": 15.899999999999999,
+   "incidence_per_100k": 2233.9,
+   "screen_detected_per_100k": 749.8000000000001,
+   "symptom_detected_per_100k": 1552.5,
+   "colos_per_person": 4.984243,
+   "policy_colos_per_person": 4.984243,
+   "total_colos_per_person": 5.000582,
+   "life_years_from40": 37.559885,
+   "cost_per_person": 7240.22180225,
+   "crc_death_se": 9.841480419230898,
+   "incidence_se": 12.449032936442556,
+   "colos_se": 0.001628578505129084,
+   "life_years_se": 0.01256381821572947,
+   "deaths_averted_per_100k": 1097.4,
+   "cases_averted_per_100k": 2322.4,
+   "death_reduction_pct": 58.15580286168522,
+   "incidence_reduction_pct": 50.97118275793955,
+   "deaths_averted_per_1000_colos": 2.2017385588945007,
+   "cases_averted_per_1000_colos": 4.659483897554754,
+   "lyg_per_1000": 155.33599999999836,
+   "comp_death_se": 1.5524174696260022
+  },
+  "bestfixed_q5y_48_54_60_66_72_78": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 721.6,
+   "comp_death_per_100k": 15.100000000000001,
+   "incidence_per_100k": 2131.8,
+   "screen_detected_per_100k": 794.1,
+   "symptom_detected_per_100k": 1397.4,
+   "colos_per_person": 4.879551,
+   "policy_colos_per_person": 4.879551,
+   "total_colos_per_person": 4.894339,
+   "life_years_from40": 37.555067,
+   "cost_per_person": 7060.935961,
+   "crc_death_se": 7.573638491504597,
+   "incidence_se": 15.511557660423135,
+   "colos_se": 0.001992450210696675,
+   "life_years_se": 0.016748488652947133,
+   "deaths_averted_per_100k": 1165.4,
+   "cases_averted_per_100k": 2424.5,
+   "death_reduction_pct": 61.75940646528882,
+   "incidence_reduction_pct": 53.212036081908565,
+   "deaths_averted_per_1000_colos": 2.3883345004489147,
+   "cases_averted_per_1000_colos": 4.9686948655726715,
+   "lyg_per_1000": 150.51799999999815,
+   "comp_death_se": 1.2352285107154102
+  },
+  "dp_death_lam0.00069_q5y": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 681.4,
+   "comp_death_per_100k": 17.4,
+   "incidence_per_100k": 2048.1,
+   "screen_detected_per_100k": 764.6,
+   "symptom_detected_per_100k": 1338.6000000000001,
+   "colos_per_person": 4.581369,
+   "policy_colos_per_person": 4.581369,
+   "total_colos_per_person": 4.595489,
+   "life_years_from40": 37.546689,
+   "cost_per_person": 6698.46629525,
+   "crc_death_se": 7.388611435673717,
+   "incidence_se": 14.983130865286995,
+   "colos_se": 0.002186050259450177,
+   "life_years_se": 0.012600921058649598,
+   "deaths_averted_per_100k": 1205.6000000000004,
+   "cases_averted_per_100k": 2508.2000000000003,
+   "death_reduction_pct": 63.88977212506625,
+   "incidence_reduction_pct": 55.04905295963831,
+   "deaths_averted_per_1000_colos": 2.6315278249798273,
+   "cases_averted_per_1000_colos": 5.474782755984076,
+   "lyg_per_1000": 142.1399999999977,
+   "comp_death_se": 1.3541359645642366
+  },
+  "us_q10y_surv_long": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 824.4,
+   "comp_death_per_100k": 13.6,
+   "incidence_per_100k": 2280.2,
+   "screen_detected_per_100k": 616.2,
+   "symptom_detected_per_100k": 1726.6,
+   "colos_per_person": 3.479078,
+   "policy_colos_per_person": 3.479078,
+   "total_colos_per_person": 3.497265,
+   "life_years_from40": 37.538232,
+   "cost_per_person": 5492.685877,
+   "crc_death_se": 11.136095885854585,
+   "incidence_se": 14.048712246660676,
+   "colos_se": 0.0009695391200272153,
+   "life_years_se": 0.012957244378907651,
+   "deaths_averted_per_100k": 1062.6000000000004,
+   "cases_averted_per_100k": 2276.1000000000004,
+   "death_reduction_pct": 56.31160572337044,
+   "incidence_reduction_pct": 49.955007352457045,
+   "deaths_averted_per_1000_colos": 3.05425747856185,
+   "cases_averted_per_1000_colos": 6.542250561786774,
+   "lyg_per_1000": 133.68299999999778,
+   "comp_death_se": 0.6585470450365074
+  }
+ },
+ "s17_rows": [
+  {
+   "label": "US programme, screening only (45-75)",
+   "arm": "us_q10y"
+  },
+  {
+   "label": "Adaptive, lambda = 0.00107",
+   "arm": "dp_death_lam0.00107_us"
+  },
+  {
+   "label": "Adaptive, lambda = 0.00101",
+   "arm": "dp_death_lam0.00101_us"
+  },
+  {
+   "label": "Three-tier rule (52; 10/5/3/3)",
+   "arm": "rule_52_10_5_3_3"
+  },
+  {
+   "label": "Adaptive + observed risk class, lambda = 0.001561",
+   "arm": "dp_death_lam0.001561_obsclass"
+  }
+ ],
+ "s17": {
+  "us_q10y": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 879.9,
+   "comp_death_per_100k": 11.299999999999999,
+   "incidence_per_100k": 2415.1,
+   "screen_detected_per_100k": 621.8,
+   "symptom_detected_per_100k": 1861.0000000000002,
+   "colos_per_person": 3.360531,
+   "policy_colos_per_person": 3.360531,
+   "total_colos_per_person": 3.380147,
+   "life_years_from40": 37.528092,
+   "cost_per_person": 5414.06388625,
+   "crc_death_se": 10.947217863337164,
+   "incidence_se": 16.661000791321662,
+   "colos_se": 0.0010025624800060091,
+   "life_years_se": 0.014708387109687453,
+   "deaths_averted_per_100k": 1007.1000000000003,
+   "cases_averted_per_100k": 2141.2000000000003,
+   "death_reduction_pct": 53.3704292527822,
+   "incidence_reduction_pct": 46.99427166780063,
+   "deaths_averted_per_1000_colos": 2.996847819585655,
+   "cases_averted_per_1000_colos": 6.371612105348828,
+   "lyg_per_1000": 123.54299999999796,
+   "comp_death_se": 1.3398743067522179
+  },
+  "dp_death_lam0.00107_us": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 766.1,
+   "comp_death_per_100k": 12.1,
+   "incidence_per_100k": 2236.7000000000003,
+   "screen_detected_per_100k": 690.7,
+   "symptom_detected_per_100k": 1612.9,
+   "colos_per_person": 3.279657,
+   "policy_colos_per_person": 3.279657,
+   "total_colos_per_person": 3.29665,
+   "life_years_from40": 37.533944,
+   "cost_per_person": 5270.7501045,
+   "crc_death_se": 11.27407365782685,
+   "incidence_se": 16.172930600559884,
+   "colos_se": 0.0018575214244000641,
+   "life_years_se": 0.01586359278347758,
+   "deaths_averted_per_100k": 1120.9,
+   "cases_averted_per_100k": 2319.6,
+   "death_reduction_pct": 59.40116587175411,
+   "incidence_reduction_pct": 50.90972938568575,
+   "deaths_averted_per_1000_colos": 3.417735452213448,
+   "cases_averted_per_1000_colos": 7.072690833218229,
+   "lyg_per_1000": 129.39499999999526,
+   "comp_death_se": 1.041001542038395
+  },
+  "dp_death_lam0.00101_us": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 748.6999999999999,
+   "comp_death_per_100k": 11.9,
+   "incidence_per_100k": 2189.8999999999996,
+   "screen_detected_per_100k": 696.9000000000001,
+   "symptom_detected_per_100k": 1553.0,
+   "colos_per_person": 3.65506,
+   "policy_colos_per_person": 3.65506,
+   "total_colos_per_person": 3.671457,
+   "life_years_from40": 37.527808,
+   "cost_per_person": 5679.025631,
+   "crc_death_se": 8.690315238664732,
+   "incidence_se": 17.104308475382823,
+   "colos_se": 0.0015878001995478417,
+   "life_years_se": 0.011331999999999889,
+   "deaths_averted_per_100k": 1138.3000000000002,
+   "cases_averted_per_100k": 2366.4000000000005,
+   "death_reduction_pct": 60.3232644409115,
+   "incidence_reduction_pct": 51.93687860764218,
+   "deaths_averted_per_1000_colos": 3.1143127609396295,
+   "cases_averted_per_1000_colos": 6.474312323190318,
+   "lyg_per_1000": 123.25899999999734,
+   "comp_death_se": 0.8762960326522683
+  },
+  "rule_52_10_5_3_3": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 854.8,
+   "comp_death_per_100k": 9.2,
+   "incidence_per_100k": 2355.5,
+   "screen_detected_per_100k": 594.7,
+   "symptom_detected_per_100k": 1828.5,
+   "colos_per_person": 2.889914,
+   "policy_colos_per_person": 2.889914,
+   "total_colos_per_person": 2.909184,
+   "life_years_from40": 37.526485,
+   "cost_per_person": 4865.1889355,
+   "crc_death_se": 9.452819128370344,
+   "incidence_se": 17.506014004215505,
+   "colos_se": 0.0016399885108711824,
+   "life_years_se": 0.01250838345186747,
+   "deaths_averted_per_100k": 1032.2000000000003,
+   "cases_averted_per_100k": 2200.8,
+   "death_reduction_pct": 54.700582935877065,
+   "incidence_reduction_pct": 48.30235059148871,
+   "deaths_averted_per_1000_colos": 3.571732584429849,
+   "cases_averted_per_1000_colos": 7.615451532467749,
+   "lyg_per_1000": 121.93599999999805,
+   "comp_death_se": 0.9558683018733888
+  },
+  "dp_death_lam0.001561_obsclass": {
+   "n": 1000000,
+   "n_chunks": 20,
+   "crc_death_per_100k": 842.7,
+   "comp_death_per_100k": 7.3999999999999995,
+   "incidence_per_100k": 2312.6,
+   "screen_detected_per_100k": 484.8,
+   "symptom_detected_per_100k": 1876.3999999999999,
+   "colos_per_person": 1.663459,
+   "policy_colos_per_person": 1.663459,
+   "total_colos_per_person": 1.683285,
+   "life_years_from40": 37.523452,
+   "cost_per_person": 3418.637058,
+   "crc_death_se": 8.686680669429004,
+   "incidence_se": 13.887593857752847,
+   "colos_se": 0.0023397964261425526,
+   "life_years_se": 0.014256801841115609,
+   "deaths_averted_per_100k": 1044.3000000000002,
+   "cases_averted_per_100k": 2243.7000000000003,
+   "death_reduction_pct": 55.34181240063593,
+   "incidence_reduction_pct": 49.243904044948756,
+   "deaths_averted_per_1000_colos": 6.277882412491082,
+   "cases_averted_per_1000_colos": 13.488159311410742,
+   "lyg_per_1000": 118.90299999999598,
+   "comp_death_se": 0.9635460822563593
+  }
+ },
+ "table5": {
+  "dp_death_lam0.001561_q10y - q10y": {
+   "colos": {
+    "mean": -0.28697300000000003,
+    "se_chunk": 0.001464124868847925,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.2900374485691561,
+     -0.283908551430844
+    ],
+    "t": -196.0030910654569,
+    "p_two_sided": 7.080637473181192e-33,
+    "se_person": 0.0014191291383093049,
+    "n_persons": 1000000,
+    "ratio_to_se": 196.0030910654569
+   },
+   "death": {
+    "mean": -128.2,
+    "se_chunk": 13.350261184119596,
+    "n_chunks": 20,
+    "ci95_t": [
+     -156.14241779099524,
+     -100.25758220900474
+    ],
+    "t": -9.602808381943603,
+    "p_two_sided": 1.0069519636551383e-08,
+    "se_person": 13.170563322187036,
+    "n_persons": 1000000,
+    "ratio_to_se": 9.602808381943603,
+    "p_holm": 5.034759818275692e-08
+   },
+   "dx": {
+    "mean": -182.9,
+    "se_chunk": 14.552608737014527,
+    "n_chunks": 20,
+    "ci95_t": [
+     -213.35896014096326,
+     -152.44103985903675
+    ],
+    "t": -12.568193325695226,
+    "p_two_sided": 1.1814542141694774e-10,
+    "se_person": 20.863292713926633,
+    "n_persons": 1000000,
+    "ratio_to_se": 12.568193325695226
+   },
+   "comp": {
+    "mean": 0.1999999999999999,
+    "se_chunk": 1.0249518602302614,
+    "n_chunks": 20,
+    "ci95_t": [
+     -1.945248898072433,
+     2.3452488980724326
+    ],
+    "t": 0.19513111567509983,
+    "p_two_sided": 0.8473618161544301,
+    "se_person": 1.2806254721820893,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.19513111567509983
+   },
+   "ly": {
+    "mean": -29.030999999998677,
+    "se_chunk": 12.301822498698085,
+    "n_chunks": 20,
+    "ci95_t": [
+     -54.77901040283453,
+     -3.282989597162821
+    ],
+    "t": -2.359894235433088,
+    "p_two_sided": 0.029129966617509297,
+    "se_person": 16.187051251592045,
+    "n_persons": 1000000,
+    "ratio_to_se": 2.359894235433088
+   }
+  },
+  "dp_death_lam0.001561_q10y - bestfixed_q10y_54_64_74": {
+   "colos": {
+    "mean": -0.15517299999999995,
+    "se_chunk": 0.0013629274027853308,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.15802563983844184,
+     -0.15232036016155806
+    ],
+    "t": -113.85272589198988,
+    "p_two_sided": 2.1317200114375263e-28,
+    "se_person": 0.0014945589897282661,
+    "n_persons": 1000000,
+    "ratio_to_se": 113.85272589198988
+   },
+   "death": {
+    "mean": -81.9,
+    "se_chunk": 14.051390641049322,
+    "n_chunks": 20,
+    "ci95_t": [
+     -111.30989860960338,
+     -52.49010139039663
+    ],
+    "t": -5.828604590974771,
+    "p_two_sided": 1.294316185877638e-05,
+    "se_person": 12.95158137578035,
+    "n_persons": 1000000,
+    "ratio_to_se": 5.828604590974771,
+    "p_holm": 3.8829485576329136e-05
+   },
+   "dx": {
+    "mean": -105.6,
+    "se_chunk": 16.722251170537007,
+    "n_chunks": 20,
+    "ci95_t": [
+     -140.60007394379068,
+     -70.59992605620931
+    ],
+    "t": -6.314939234141932,
+    "p_two_sided": 4.630627554547361e-06,
+    "se_person": 20.611386985578484,
+    "n_persons": 1000000,
+    "ratio_to_se": 6.314939234141932
+   },
+   "comp": {
+    "mean": 0.9,
+    "se_chunk": 1.010211025375131,
+    "n_chunks": 20,
+    "ci95_t": [
+     -1.2143959761385856,
+     3.0143959761385855
+    ],
+    "t": 0.8909029671951904,
+    "p_two_sided": 0.3841243421295387,
+    "se_person": 1.2529967118874499,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.8909029671951904
+   },
+   "ly": {
+    "mean": -22.232999999999084,
+    "se_chunk": 12.327329524699294,
+    "n_chunks": 20,
+    "ci95_t": [
+     -48.034397221811886,
+     3.5683972218137185
+    ],
+    "t": -1.8035536370997938,
+    "p_two_sided": 0.08718247237492067,
+    "se_person": 16.186287736526314,
+    "n_persons": 1000000,
+    "ratio_to_se": 1.8035536370997938
+   }
+  },
+  "dp_death_lam0.00069_q5y - q5y": {
+   "colos": {
+    "mean": -0.40287400000000007,
+    "se_chunk": 0.0018868464919570512,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.40682321509464203,
+     -0.3989247849053581
+    ],
+    "t": -213.51710471270832,
+    "p_two_sided": 1.3936466581554674e-33,
+    "se_person": 0.002485661827087248,
+    "n_persons": 1000000,
+    "ratio_to_se": 213.51710471270832
+   },
+   "death": {
+    "mean": -108.2,
+    "se_chunk": 11.92335170115658,
+    "n_chunks": 20,
+    "ci95_t": [
+     -133.1558619196904,
+     -83.2441380803096
+    ],
+    "t": -9.074629576640305,
+    "p_two_sided": 2.45556388567175e-08,
+    "se_person": 11.920924245562285,
+    "n_persons": 1000000,
+    "ratio_to_se": 9.074629576640305,
+    "p_holm": 9.822255542687e-08
+   },
+   "dx": {
+    "mean": -185.8,
+    "se_chunk": 20.16035713969373,
+    "n_chunks": 20,
+    "ci95_t": [
+     -227.99611243884036,
+     -143.60388756115967
+    ],
+    "t": -9.216106575521838,
+    "p_two_sided": 1.9276381990194197e-08,
+    "se_person": 19.805702982370253,
+    "n_persons": 1000000,
+    "ratio_to_se": 9.216106575521838
+   },
+   "comp": {
+    "mean": 1.4999999999999998,
+    "se_chunk": 1.8630761207151323,
+    "n_chunks": 20,
+    "ci95_t": [
+     -2.3994631358504046,
+     5.399463135850405
+    ],
+    "t": 0.8051200824925138,
+    "p_two_sided": 0.4307110632925705,
+    "se_person": 1.824829055007915,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.8051200824925138
+   },
+   "ly": {
+    "mean": -13.196000000001003,
+    "se_chunk": 13.996100103430882,
+    "n_chunks": 20,
+    "ci95_t": [
+     -42.49017418438782,
+     16.09817418438581
+    ],
+    "t": -0.9428340682392127,
+    "p_two_sided": 0.3576008934110635,
+    "se_person": 17.90066776127331,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.9428340682392127
+   }
+  },
+  "dp_death_lam0.00069_q5y - bestfixed_q5y_48_54_60_66_72_78": {
+   "colos": {
+    "mean": -0.298182,
+    "se_chunk": 0.0024343104070547027,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.3032770702378619,
+     -0.2930869297621381
+    ],
+    "t": -122.49136311287987,
+    "p_two_sided": 5.321501238494545e-29,
+    "se_person": 0.0024655274433073283,
+    "n_persons": 1000000,
+    "ratio_to_se": 122.49136311287987
+   },
+   "death": {
+    "mean": -40.2,
+    "se_chunk": 9.178808545546067,
+    "n_chunks": 20,
+    "ci95_t": [
+     -59.41146707663604,
+     -20.988532923363962
+    ],
+    "t": -4.37965339406787,
+    "p_two_sided": 0.00032229539754875206,
+    "se_person": 11.661840333263031,
+    "n_persons": 1000000,
+    "ratio_to_se": 4.37965339406787,
+    "p_holm": 0.0006445907950975041
+   },
+   "dx": {
+    "mean": -83.70000000000002,
+    "se_chunk": 15.979773399355102,
+    "n_chunks": 20,
+    "ci95_t": [
+     -117.14605010884355,
+     -50.25394989115649
+    ],
+    "t": -5.237871520967745,
+    "p_two_sided": 4.686369437589717e-05,
+    "se_person": 19.582731622359997,
+    "n_persons": 1000000,
+    "ratio_to_se": 5.237871520967745
+   },
+   "comp": {
+    "mean": 2.3,
+    "se_chunk": 1.7367543837496664,
+    "n_chunks": 20,
+    "ci95_t": [
+     -1.3350687017870513,
+     5.935068701787051
+    ],
+    "t": 1.3243093102401053,
+    "p_two_sided": 0.20111103436207461,
+    "se_person": 1.8027750719371416,
+    "n_persons": 1000000,
+    "ratio_to_se": 1.3243093102401053
+   },
+   "ly": {
+    "mean": -8.377999999999883,
+    "se_chunk": 15.264948766442531,
+    "n_chunks": 20,
+    "ci95_t": [
+     -40.32790495747384,
+     23.571904957474075
+    ],
+    "t": -0.5488390513578095,
+    "p_two_sided": 0.5895081231623776,
+    "se_person": 17.905213833009604,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.5488390513578095
+   }
+  },
+  "dp_death_lam0.001561_obsclass - q10y": {
+   "colos": {
+    "mean": -0.9110380000000001,
+    "se_chunk": 0.0024099447034494743,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.9160820722341136,
+     -0.9059939277658866
+    ],
+    "t": -378.0327402101741,
+    "p_two_sided": 2.70040838971708e-38,
+    "se_person": 0.0023895266209844734,
+    "n_persons": 1000000,
+    "ratio_to_se": 378.0327402101741
+   },
+   "death": {
+    "mean": -184.90000000000003,
+    "se_chunk": 9.609726432384175,
+    "n_chunks": 20,
+    "ci95_t": [
+     -205.01338857926302,
+     -164.78661142073705
+    ],
+    "t": -19.240922340608847,
+    "p_two_sided": 6.427502072976051e-14,
+    "se_person": 13.471302589801525,
+    "n_persons": 1000000,
+    "ratio_to_se": 19.240922340608847,
+    "p_holm": 4.4992514510832357e-13
+   },
+   "dx": {
+    "mean": -381.3,
+    "se_chunk": 17.104185391147304,
+    "n_chunks": 20,
+    "ci95_t": [
+     -417.0994714547297,
+     -345.5005285452703
+    ],
+    "t": -22.292789237267698,
+    "p_two_sided": 4.389858217729094e-15,
+    "se_person": 21.40946212951342,
+    "n_persons": 1000000,
+    "ratio_to_se": 22.292789237267698
+   },
+   "comp": {
+    "mean": -0.7000000000000002,
+    "se_chunk": 1.3554956366778284,
+    "n_chunks": 20,
+    "ci95_t": [
+     -3.537084973212138,
+     2.1370849732121378
+    ],
+    "t": -0.5164162694876862,
+    "p_two_sided": 0.6115221411311713,
+    "se_person": 1.2449903855054711,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.5164162694876862
+   },
+   "ly": {
+    "mean": -10.357999999999084,
+    "se_chunk": 11.906254870975161,
+    "n_chunks": 20,
+    "ci95_t": [
+     -35.27807784286564,
+     14.562077842867478
+    ],
+    "t": -0.8699628986819035,
+    "p_two_sided": 0.3951788843003976,
+    "se_person": 17.87677589194851,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.8699628986819035
+   }
+  },
+  "rule_52_10_5_3_3 - q10y": {
+   "colos": {
+    "mean": 0.3154170000000001,
+    "se_chunk": 0.0015317449801486376,
+    "n_chunks": 20,
+    "ci95_t": [
+     0.3122110209113299,
+     0.3186229790886703
+    ],
+    "t": 205.92004810708937,
+    "p_two_sided": 2.7731696848866195e-33,
+    "se_person": 0.0012491287669546631,
+    "n_persons": 1000000,
+    "ratio_to_se": 205.92004810708937
+   },
+   "death": {
+    "mean": -172.8,
+    "se_chunk": 11.868933353396525,
+    "n_chunks": 20,
+    "ci95_t": [
+     -197.64196300882747,
+     -147.95803699117255
+    ],
+    "t": -14.559016792401986,
+    "p_two_sided": 9.292386354876555e-12,
+    "se_person": 12.939486372739363,
+    "n_persons": 1000000,
+    "ratio_to_se": 14.559016792401986,
+    "p_holm": 5.5754318129259326e-11
+   },
+   "dx": {
+    "mean": -338.4,
+    "se_chunk": 22.866017074298384,
+    "n_chunks": 20,
+    "ci95_t": [
+     -386.25912376501657,
+     -290.5408762349834
+    ],
+    "t": -14.799254233933235,
+    "p_two_sided": 6.974388320658039e-12,
+    "se_person": 20.388376618208245,
+    "n_persons": 1000000,
+    "ratio_to_se": 14.799254233933235
+   },
+   "comp": {
+    "mean": 1.1,
+    "se_chunk": 1.3647826123406497,
+    "n_chunks": 20,
+    "ci95_t": [
+     -1.756522836667127,
+     3.9565228366671272
+    ],
+    "t": 0.8059891663724099,
+    "p_two_sided": 0.43022191613747074,
+    "se_person": 1.3152948414711132,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.8059891663724099
+   },
+   "ly": {
+    "mean": -7.324999999998909,
+    "se_chunk": 12.15615814266436,
+    "n_chunks": 20,
+    "ci95_t": [
+     -32.76813140178629,
+     18.11813140178847
+    ],
+    "t": -0.6025752473793855,
+    "p_two_sided": 0.5539158456346718,
+    "se_person": 15.958405183948384,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.6025752473793855
+   }
+  },
+  "bestfixed_q10y_54_64_74 - q10y": {
+   "colos": {
+    "mean": -0.1318,
+    "se_chunk": 0.0007241256070163891,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.1333156123138983,
+     -0.1302843876861017
+    ],
+    "t": -182.0126214608745,
+    "p_two_sided": 2.88954320319677e-32,
+    "se_person": 0.0008837949655285106,
+    "n_persons": 1000000,
+    "ratio_to_se": 182.0126214608745
+   },
+   "death": {
+    "mean": -46.29999999999999,
+    "se_chunk": 12.475892542693769,
+    "n_chunks": 20,
+    "ci95_t": [
+     -72.41234319207072,
+     -20.187656807929265
+    ],
+    "t": -3.7111573253421906,
+    "p_two_sided": 0.001481575820683219,
+    "se_person": 13.369668472255961,
+    "n_persons": 1000000,
+    "ratio_to_se": 3.7111573253421906,
+    "p_holm": 0.001481575820683219
+   },
+   "dx": {
+    "mean": -77.3,
+    "se_chunk": 24.06931875361573,
+    "n_chunks": 20,
+    "ci95_t": [
+     -127.67766312453763,
+     -26.922336875462364
+    ],
+    "t": -3.211557451678514,
+    "p_two_sided": 0.004593582948374183,
+    "se_person": 20.862513270324378,
+    "n_persons": 1000000,
+    "ratio_to_se": 3.211557451678514
+   },
+   "comp": {
+    "mean": -0.7000000000000001,
+    "se_chunk": 1.1812125794685462,
+    "n_chunks": 20,
+    "ci95_t": [
+     -3.1723063421972992,
+     1.7723063421972989
+    ],
+    "t": -0.5926113657839182,
+    "p_two_sided": 0.5604289019520722,
+    "se_person": 1.2449903855054714,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.5926113657839182
+   },
+   "ly": {
+    "mean": -6.797999999999592,
+    "se_chunk": 14.733626909038025,
+    "n_chunks": 20,
+    "ci95_t": [
+     -37.63583552929304,
+     24.039835529293857
+    ],
+    "t": -0.46139352122656957,
+    "p_two_sided": 0.6497547495045284,
+    "se_person": 15.961248840509324,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.46139352122656957
+   }
+  },
+  "extra": {
+   "dp_death_lam0.001561_q10y - q10y (comp, LY)": {
+    "comp": {
+     "mean": 0.1999999999999999,
+     "se_chunk": 1.0249518602302614,
+     "n_chunks": 20,
+     "ci95_t": [
+      -1.945248898072433,
+      2.3452488980724326
+     ],
+     "t": 0.19513111567509983,
+     "p_two_sided": 0.8473618161544301,
+     "se_person": 1.2806254721820893,
+     "n_persons": 1000000,
+     "ratio_to_se": 0.19513111567509983
+    },
+    "ly": {
+     "mean": -29.030999999998677,
+     "se_chunk": 12.301822498698085,
+     "n_chunks": 20,
+     "ci95_t": [
+      -54.77901040283453,
+      -3.282989597162821
+     ],
+     "t": -2.359894235433088,
+     "p_two_sided": 0.029129966617509297,
+     "se_person": 16.187051251592045,
+     "n_persons": 1000000,
+     "ratio_to_se": 2.359894235433088
+    }
+   },
+   "dp_death_lam0.00069_q5y - q5y (comp, LY)": {
+    "comp": {
+     "mean": 1.4999999999999998,
+     "se_chunk": 1.8630761207151323,
+     "n_chunks": 20,
+     "ci95_t": [
+      -2.3994631358504046,
+      5.399463135850405
+     ],
+     "t": 0.8051200824925138,
+     "p_two_sided": 0.4307110632925705,
+     "se_person": 1.824829055007915,
+     "n_persons": 1000000,
+     "ratio_to_se": 0.8051200824925138
+    },
+    "ly": {
+     "mean": -13.196000000001003,
+     "se_chunk": 13.996100103430882,
+     "n_chunks": 20,
+     "ci95_t": [
+      -42.49017418438782,
+      16.09817418438581
+     ],
+     "t": -0.9428340682392127,
+     "p_two_sided": 0.3576008934110635,
+     "se_person": 17.90066776127331,
+     "n_persons": 1000000,
+     "ratio_to_se": 0.9428340682392127
+    }
+   }
+  }
+ },
+ "holm_family": [
+  "dp_death_lam0.001561_q10y - q10y",
+  "dp_death_lam0.001561_q10y - bestfixed_q10y_54_64_74",
+  "dp_death_lam0.00069_q5y - q5y",
+  "dp_death_lam0.00069_q5y - bestfixed_q5y_48_54_60_66_72_78",
+  "dp_death_lam0.001561_obsclass - q10y",
+  "rule_52_10_5_3_3 - q10y",
+  "bestfixed_q10y_54_64_74 - q10y"
+ ],
+ "table3": {
+  "dp_death_lam0.001561_q10y - q10y": {
+   "colos": {
+    "mean": -0.28697300000000003,
+    "se_chunk": 0.001464124868847925,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.2900374485691561,
+     -0.283908551430844
+    ],
+    "t": -196.0030910654569,
+    "p_two_sided": 7.080637473181192e-33,
+    "se_person": 0.0014191291383093049,
+    "n_persons": 1000000,
+    "ratio_to_se": 196.0030910654569
+   },
+   "death": {
+    "mean": -128.2,
+    "se_chunk": 13.350261184119596,
+    "n_chunks": 20,
+    "ci95_t": [
+     -156.14241779099524,
+     -100.25758220900474
+    ],
+    "t": -9.602808381943603,
+    "p_two_sided": 1.0069519636551383e-08,
+    "se_person": 13.170563322187036,
+    "n_persons": 1000000,
+    "ratio_to_se": 9.602808381943603
+   },
+   "dx": {
+    "mean": -182.9,
+    "se_chunk": 14.552608737014527,
+    "n_chunks": 20,
+    "ci95_t": [
+     -213.35896014096326,
+     -152.44103985903675
+    ],
+    "t": -12.568193325695226,
+    "p_two_sided": 1.1814542141694774e-10,
+    "se_person": 20.863292713926633,
+    "n_persons": 1000000,
+    "ratio_to_se": 12.568193325695226
+   },
+   "comp": {
+    "mean": 0.1999999999999999,
+    "se_chunk": 1.0249518602302614,
+    "n_chunks": 20,
+    "ci95_t": [
+     -1.945248898072433,
+     2.3452488980724326
+    ],
+    "t": 0.19513111567509983,
+    "p_two_sided": 0.8473618161544301,
+    "se_person": 1.2806254721820893,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.19513111567509983
+   },
+   "ly": {
+    "mean": -29.030999999998677,
+    "se_chunk": 12.301822498698085,
+    "n_chunks": 20,
+    "ci95_t": [
+     -54.77901040283453,
+     -3.282989597162821
+    ],
+    "t": -2.359894235433088,
+    "p_two_sided": 0.029129966617509297,
+    "se_person": 16.187051251592045,
+    "n_persons": 1000000,
+    "ratio_to_se": 2.359894235433088
+   }
+  },
+  "dp_death_lam0.001561_q10y - bestfixed_q10y_54_64_74": {
+   "colos": {
+    "mean": -0.15517299999999995,
+    "se_chunk": 0.0013629274027853308,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.15802563983844184,
+     -0.15232036016155806
+    ],
+    "t": -113.85272589198988,
+    "p_two_sided": 2.1317200114375263e-28,
+    "se_person": 0.0014945589897282661,
+    "n_persons": 1000000,
+    "ratio_to_se": 113.85272589198988
+   },
+   "death": {
+    "mean": -81.9,
+    "se_chunk": 14.051390641049322,
+    "n_chunks": 20,
+    "ci95_t": [
+     -111.30989860960338,
+     -52.49010139039663
+    ],
+    "t": -5.828604590974771,
+    "p_two_sided": 1.294316185877638e-05,
+    "se_person": 12.95158137578035,
+    "n_persons": 1000000,
+    "ratio_to_se": 5.828604590974771
+   },
+   "dx": {
+    "mean": -105.6,
+    "se_chunk": 16.722251170537007,
+    "n_chunks": 20,
+    "ci95_t": [
+     -140.60007394379068,
+     -70.59992605620931
+    ],
+    "t": -6.314939234141932,
+    "p_two_sided": 4.630627554547361e-06,
+    "se_person": 20.611386985578484,
+    "n_persons": 1000000,
+    "ratio_to_se": 6.314939234141932
+   },
+   "comp": {
+    "mean": 0.9,
+    "se_chunk": 1.010211025375131,
+    "n_chunks": 20,
+    "ci95_t": [
+     -1.2143959761385856,
+     3.0143959761385855
+    ],
+    "t": 0.8909029671951904,
+    "p_two_sided": 0.3841243421295387,
+    "se_person": 1.2529967118874499,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.8909029671951904
+   },
+   "ly": {
+    "mean": -22.232999999999084,
+    "se_chunk": 12.327329524699294,
+    "n_chunks": 20,
+    "ci95_t": [
+     -48.034397221811886,
+     3.5683972218137185
+    ],
+    "t": -1.8035536370997938,
+    "p_two_sided": 0.08718247237492067,
+    "se_person": 16.186287736526314,
+    "n_persons": 1000000,
+    "ratio_to_se": 1.8035536370997938
+   }
+  },
+  "dp_death_lam0.00069_q5y - q5y": {
+   "colos": {
+    "mean": -0.40287400000000007,
+    "se_chunk": 0.0018868464919570512,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.40682321509464203,
+     -0.3989247849053581
+    ],
+    "t": -213.51710471270832,
+    "p_two_sided": 1.3936466581554674e-33,
+    "se_person": 0.002485661827087248,
+    "n_persons": 1000000,
+    "ratio_to_se": 213.51710471270832
+   },
+   "death": {
+    "mean": -108.2,
+    "se_chunk": 11.92335170115658,
+    "n_chunks": 20,
+    "ci95_t": [
+     -133.1558619196904,
+     -83.2441380803096
+    ],
+    "t": -9.074629576640305,
+    "p_two_sided": 2.45556388567175e-08,
+    "se_person": 11.920924245562285,
+    "n_persons": 1000000,
+    "ratio_to_se": 9.074629576640305
+   },
+   "dx": {
+    "mean": -185.8,
+    "se_chunk": 20.16035713969373,
+    "n_chunks": 20,
+    "ci95_t": [
+     -227.99611243884036,
+     -143.60388756115967
+    ],
+    "t": -9.216106575521838,
+    "p_two_sided": 1.9276381990194197e-08,
+    "se_person": 19.805702982370253,
+    "n_persons": 1000000,
+    "ratio_to_se": 9.216106575521838
+   },
+   "comp": {
+    "mean": 1.4999999999999998,
+    "se_chunk": 1.8630761207151323,
+    "n_chunks": 20,
+    "ci95_t": [
+     -2.3994631358504046,
+     5.399463135850405
+    ],
+    "t": 0.8051200824925138,
+    "p_two_sided": 0.4307110632925705,
+    "se_person": 1.824829055007915,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.8051200824925138
+   },
+   "ly": {
+    "mean": -13.196000000001003,
+    "se_chunk": 13.996100103430882,
+    "n_chunks": 20,
+    "ci95_t": [
+     -42.49017418438782,
+     16.09817418438581
+    ],
+    "t": -0.9428340682392127,
+    "p_two_sided": 0.3576008934110635,
+    "se_person": 17.90066776127331,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.9428340682392127
+   }
+  },
+  "dp_death_lam0.00069_q5y - bestfixed_q5y_48_54_60_66_72_78": {
+   "colos": {
+    "mean": -0.298182,
+    "se_chunk": 0.0024343104070547027,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.3032770702378619,
+     -0.2930869297621381
+    ],
+    "t": -122.49136311287987,
+    "p_two_sided": 5.321501238494545e-29,
+    "se_person": 0.0024655274433073283,
+    "n_persons": 1000000,
+    "ratio_to_se": 122.49136311287987
+   },
+   "death": {
+    "mean": -40.2,
+    "se_chunk": 9.178808545546067,
+    "n_chunks": 20,
+    "ci95_t": [
+     -59.41146707663604,
+     -20.988532923363962
+    ],
+    "t": -4.37965339406787,
+    "p_two_sided": 0.00032229539754875206,
+    "se_person": 11.661840333263031,
+    "n_persons": 1000000,
+    "ratio_to_se": 4.37965339406787
+   },
+   "dx": {
+    "mean": -83.70000000000002,
+    "se_chunk": 15.979773399355102,
+    "n_chunks": 20,
+    "ci95_t": [
+     -117.14605010884355,
+     -50.25394989115649
+    ],
+    "t": -5.237871520967745,
+    "p_two_sided": 4.686369437589717e-05,
+    "se_person": 19.582731622359997,
+    "n_persons": 1000000,
+    "ratio_to_se": 5.237871520967745
+   },
+   "comp": {
+    "mean": 2.3,
+    "se_chunk": 1.7367543837496664,
+    "n_chunks": 20,
+    "ci95_t": [
+     -1.3350687017870513,
+     5.935068701787051
+    ],
+    "t": 1.3243093102401053,
+    "p_two_sided": 0.20111103436207461,
+    "se_person": 1.8027750719371416,
+    "n_persons": 1000000,
+    "ratio_to_se": 1.3243093102401053
+   },
+   "ly": {
+    "mean": -8.377999999999883,
+    "se_chunk": 15.264948766442531,
+    "n_chunks": 20,
+    "ci95_t": [
+     -40.32790495747384,
+     23.571904957474075
+    ],
+    "t": -0.5488390513578095,
+    "p_two_sided": 0.5895081231623776,
+    "se_person": 17.905213833009604,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.5488390513578095
+   }
+  },
+  "dp_death_lam0.001189_surv - q10y_surv": {
+   "colos": {
+    "mean": -0.07166399999999999,
+    "se_chunk": 0.0016252323558575599,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.07506565041481247,
+     -0.06826234958518751
+    ],
+    "t": -44.09461806597261,
+    "p_two_sided": 1.3288405490191932e-20,
+    "se_person": 0.00144342452333967,
+    "n_persons": 1000000,
+    "ratio_to_se": 44.09461806597261
+   },
+   "death": {
+    "mean": -63.59999999999995,
+    "se_chunk": 11.262980815135274,
+    "n_chunks": 20,
+    "ci95_t": [
+     -87.17368977041687,
+     -40.02631022958304
+    ],
+    "t": -5.6468177513481885,
+    "p_two_sided": 1.91496775533131e-05,
+    "se_person": 12.32136789711704,
+    "n_persons": 1000000,
+    "ratio_to_se": 5.6468177513481885
+   },
+   "dx": {
+    "mean": -71.7,
+    "se_chunk": 11.84662954510469,
+    "n_chunks": 20,
+    "ci95_t": [
+     -96.49528060156774,
+     -46.90471939843226
+    ],
+    "t": -6.0523543618048015,
+    "p_two_sided": 8.036165600462134e-06,
+    "se_person": 19.751082228962762,
+    "n_persons": 1000000,
+    "ratio_to_se": 6.0523543618048015
+   },
+   "comp": {
+    "mean": -0.10000000000000009,
+    "se_chunk": 1.3414446258457804,
+    "n_chunks": 20,
+    "ci95_t": [
+     -2.9076758695519107,
+     2.7076758695519105
+    ],
+    "t": -0.07454649865770652,
+    "p_two_sided": 0.9413548192122797,
+    "se_person": 1.417745393221927,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.07454649865770652
+   },
+   "ly": {
+    "mean": -20.11099999999933,
+    "se_chunk": 15.496561348620974,
+    "n_chunks": 20,
+    "ci95_t": [
+     -52.54567566327638,
+     12.323675663277719
+    ],
+    "t": -1.2977717796592978,
+    "p_two_sided": 0.20990092052093498,
+    "se_person": 16.178626217810482,
+    "n_persons": 1000000,
+    "ratio_to_se": 1.2977717796592978
+   }
+  },
+  "dp_death_lam0.001189_surv - us_q10y_surv": {
+   "colos": {
+    "mean": -0.703158,
+    "se_chunk": 0.001623528256606572,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.7065560836940891,
+     -0.6997599163059108
+    ],
+    "t": -433.10487337603234,
+    "p_two_sided": 2.038658000942675e-39,
+    "se_person": 0.0015523592486455045,
+    "n_persons": 1000000,
+    "ratio_to_se": 433.10487337603234
+   },
+   "death": {
+    "mean": -2.5,
+    "se_chunk": 12.440912980544216,
+    "n_chunks": 20,
+    "ci95_t": [
+     -28.53913012707904,
+     23.53913012707904
+    ],
+    "t": -0.2009498823687327,
+    "p_two_sided": 0.8428732968404202,
+    "se_person": 12.38346264580901,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.2009498823687327
+   },
+   "dx": {
+    "mean": 30.7,
+    "se_chunk": 19.604658415258026,
+    "n_chunks": 20,
+    "ci95_t": [
+     -10.333021641592428,
+     71.73302164159243
+    ],
+    "t": 1.5659543435914511,
+    "p_two_sided": 0.13386289247063426,
+    "se_person": 20.063635265311717,
+    "n_persons": 1000000,
+    "ratio_to_se": 1.5659543435914511
+   },
+   "comp": {
+    "mean": -4.5,
+    "se_chunk": 1.296757088805926,
+    "n_chunks": 20,
+    "ci95_t": [
+     -7.2141437795952355,
+     -1.7858562204047645
+    ],
+    "t": -3.470195026382057,
+    "p_two_sided": 0.002562887948049639,
+    "se_person": 1.5652418982324106,
+    "n_persons": 1000000,
+    "ratio_to_se": 3.470195026382057
+   },
+   "ly": {
+    "mean": -29.435999999999694,
+    "se_chunk": 19.39025672857394,
+    "n_chunks": 20,
+    "ci95_t": [
+     -70.02027375405663,
+     11.148273754057236
+    ],
+    "t": -1.518082014696696,
+    "p_two_sided": 0.14545789408904042,
+    "se_person": 17.017823101918975,
+    "n_persons": 1000000,
+    "ratio_to_se": 1.518082014696696
+   }
+  },
+  "dp_death_lam0.00107_us - us_q10y_surv": {
+   "colos": {
+    "mean": -0.298056,
+    "se_chunk": 0.001828997769846985,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.3018841363277488,
+     -0.2942278636722512
+    ],
+    "t": -162.96137967676992,
+    "p_two_sided": 2.358257711752113e-31,
+    "se_person": 0.0016563518238482313,
+    "n_persons": 1000000,
+    "ratio_to_se": 162.96137967676992
+   },
+   "death": {
+    "mean": -53.6,
+    "se_chunk": 12.392357576982253,
+    "n_chunks": 20,
+    "ci95_t": [
+     -79.53750249945236,
+     -27.662497500547648
+    ],
+    "t": -4.325246400213421,
+    "p_two_sided": 0.000364785751037545,
+    "se_person": 12.192508999269807,
+    "n_persons": 1000000,
+    "ratio_to_se": 4.325246400213421
+   },
+   "dx": {
+    "mean": -32.6,
+    "se_chunk": 21.516749901316174,
+    "n_chunks": 20,
+    "ci95_t": [
+     -77.63507511614137,
+     12.43507511614137
+    ],
+    "t": -1.5150987091226946,
+    "p_two_sided": 0.14620719587390035,
+    "se_person": 19.958440209077857,
+    "n_persons": 1000000,
+    "ratio_to_se": 1.5150987091226946
+   },
+   "comp": {
+    "mean": -2.4,
+    "se_chunk": 1.5050791201444313,
+    "n_chunks": 20,
+    "ci95_t": [
+     -5.550166802249919,
+     0.750166802249919
+    ],
+    "t": -1.594600554799863,
+    "p_two_sided": 0.12730116042772274,
+    "se_person": 1.6309496926628042,
+    "n_persons": 1000000,
+    "ratio_to_se": 1.594600554799863
+   },
+   "ly": {
+    "mean": -18.557000000000336,
+    "se_chunk": 20.60733871706878,
+    "n_chunks": 20,
+    "ci95_t": [
+     -61.68865563216401,
+     24.574655632163335
+    ],
+    "t": -0.9005044394514573,
+    "p_two_sided": 0.37912458563272944,
+    "se_person": 17.013853005975587,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.9005044394514573
+   }
+  },
+  "dp_death_lam0.00101_us - us_q10y_surv": {
+   "colos": {
+    "mean": 0.07734699999999997,
+    "se_chunk": 0.001717676689754588,
+    "n_chunks": 20,
+    "ci95_t": [
+     0.07375186137064726,
+     0.08094213862935268
+    ],
+    "t": 45.030010863715496,
+    "p_two_sided": 8.950015022208666e-21,
+    "se_person": 0.0017347395916714559,
+    "n_persons": 1000000,
+    "ratio_to_se": 45.030010863715496
+   },
+   "death": {
+    "mean": -71.0,
+    "se_chunk": 12.425356078769354,
+    "n_chunks": 20,
+    "ci95_t": [
+     -97.00656915745219,
+     -44.99343084254781
+    ],
+    "t": -5.714121957544098,
+    "p_two_sided": 1.6556837671827013e-05,
+    "se_person": 12.297768506323017,
+    "n_persons": 1000000,
+    "ratio_to_se": 5.714121957544098
+   },
+   "dx": {
+    "mean": -79.4,
+    "se_chunk": 25.745352161016104,
+    "n_chunks": 20,
+    "ci95_t": [
+     -133.28564136221848,
+     -25.51435863778154
+    ],
+    "t": -3.0840518126696423,
+    "p_two_sided": 0.0061083366530089965,
+    "se_person": 20.175581842764863,
+    "n_persons": 1000000,
+    "ratio_to_se": 3.0840518126696423
+   },
+   "comp": {
+    "mean": -2.6,
+    "se_chunk": 1.723521486895209,
+    "n_chunks": 20,
+    "ci95_t": [
+     -6.207371930361168,
+     1.0073719303611681
+    ],
+    "t": -1.5085393595432917,
+    "p_two_sided": 0.14786589555644822,
+    "se_person": 1.624806413083071,
+    "n_persons": 1000000,
+    "ratio_to_se": 1.5085393595432917
+   },
+   "ly": {
+    "mean": -24.693000000000758,
+    "se_chunk": 20.05327316897342,
+    "n_chunks": 20,
+    "ci95_t": [
+     -66.66498311228193,
+     17.27898311228042
+    ],
+    "t": -1.2313700507608882,
+    "p_two_sided": 0.23320906452598056,
+    "se_person": 17.738538888857565,
+    "n_persons": 1000000,
+    "ratio_to_se": 1.2313700507608882
+   }
+  },
+  "dp_death_lam0.001561_obsclass - q10y": {
+   "colos": {
+    "mean": -0.9110380000000001,
+    "se_chunk": 0.0024099447034494743,
+    "n_chunks": 20,
+    "ci95_t": [
+     -0.9160820722341136,
+     -0.9059939277658866
+    ],
+    "t": -378.0327402101741,
+    "p_two_sided": 2.70040838971708e-38,
+    "se_person": 0.0023895266209844734,
+    "n_persons": 1000000,
+    "ratio_to_se": 378.0327402101741
+   },
+   "death": {
+    "mean": -184.90000000000003,
+    "se_chunk": 9.609726432384175,
+    "n_chunks": 20,
+    "ci95_t": [
+     -205.01338857926302,
+     -164.78661142073705
+    ],
+    "t": -19.240922340608847,
+    "p_two_sided": 6.427502072976051e-14,
+    "se_person": 13.471302589801525,
+    "n_persons": 1000000,
+    "ratio_to_se": 19.240922340608847
+   },
+   "dx": {
+    "mean": -381.3,
+    "se_chunk": 17.104185391147304,
+    "n_chunks": 20,
+    "ci95_t": [
+     -417.0994714547297,
+     -345.5005285452703
+    ],
+    "t": -22.292789237267698,
+    "p_two_sided": 4.389858217729094e-15,
+    "se_person": 21.40946212951342,
+    "n_persons": 1000000,
+    "ratio_to_se": 22.292789237267698
+   },
+   "comp": {
+    "mean": -0.7000000000000002,
+    "se_chunk": 1.3554956366778284,
+    "n_chunks": 20,
+    "ci95_t": [
+     -3.537084973212138,
+     2.1370849732121378
+    ],
+    "t": -0.5164162694876862,
+    "p_two_sided": 0.6115221411311713,
+    "se_person": 1.2449903855054711,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.5164162694876862
+   },
+   "ly": {
+    "mean": -10.357999999999084,
+    "se_chunk": 11.906254870975161,
+    "n_chunks": 20,
+    "ci95_t": [
+     -35.27807784286564,
+     14.562077842867478
+    ],
+    "t": -0.8699628986819035,
+    "p_two_sided": 0.3951788843003976,
+    "se_person": 17.87677589194851,
+    "n_persons": 1000000,
+    "ratio_to_se": 0.8699628986819035
+   }
+  }
+ },
+ "table6": {
+  "none": {
+   "low": {
+    "n": 499715,
+    "colos": 0.0,
+    "death": 710.2048167455449,
+    "dx": 1751.998639224358
+   },
+   "mid": {
+    "n": 450347,
+    "colos": 0.0,
+    "death": 1992.0194871954293,
+    "dx": 4855.145032608189
+   },
+   "high": {
+    "n": 49938,
+    "colos": 0.0,
+    "death": 12715.767551764187,
+    "dx": 29923.104649765708
+   }
+  },
+  "q10y": {
+   "low": {
+    "n": 499715,
+    "colos": 2.5845571976026336,
+    "death": 575.3279369240468,
+    "dx": 1568.293927538697
+   },
+   "mid": {
+    "n": 450347,
+    "colos": 2.573422272159024,
+    "death": 1021.4345826662551,
+    "dx": 2683.7083404574696
+   },
+   "high": {
+    "n": 49938,
+    "colos": 2.483519564259682,
+    "death": 5608.955104329369,
+    "dx": 14049.421282390165
+   }
+  },
+  "q5y": {
+   "low": {
+    "n": 499715,
+    "colos": 5.001646938755091,
+    "death": 519.8963409143212,
+    "dx": 1562.4906196532022
+   },
+   "mid": {
+    "n": 450347,
+    "colos": 4.983392805991824,
+    "death": 782.9518127133077,
+    "dx": 2214.5145854196876
+   },
+   "high": {
+    "n": 49938,
+    "colos": 4.817754014978574,
+    "death": 3548.400016019865,
+    "dx": 9127.317874163964
+   }
+  },
+  "dp_death_lam0.001561_q10y": {
+   "low": {
+    "n": 499715,
+    "colos": 1.9721000970553215,
+    "death": 596.1397996858209,
+    "dx": 1579.1000870496182
+   },
+   "mid": {
+    "n": 450347,
+    "colos": 2.3454802629972,
+    "death": 967.2541395856972,
+    "dx": 2768.9759230104787
+   },
+   "high": {
+    "n": 49938,
+    "colos": 4.921222315671432,
+    "death": 3322.1194280908326,
+    "dx": 9509.792142256398
+   }
+  },
+  "dp_death_lam0.001561_obsclass": {
+   "low": {
+    "n": 499715,
+    "colos": 0.0,
+    "death": 713.2065277208009,
+    "dx": 1746.3954454038803
+   },
+   "mid": {
+    "n": 450347,
+    "colos": 2.8604165232587317,
+    "death": 860.6696613944358,
+    "dx": 2512.7290733589875
+   },
+   "high": {
+    "n": 49938,
+    "colos": 7.514898474107894,
+    "death": 1976.4507989907486,
+    "dx": 6173.655332612439
+   }
+  }
+ },
+ "table1_engine": {
+  "none | snapshot_q2_age40": {
+   "n": 965098,
+   "death": 1945.6055239985992,
+   "dx": 4643.051793703852,
+   "colos": 0.0
+  },
+  "none | death_year_ge41_and_undiagnosed_at_40": {
+   "n": 963678,
+   "death": 1945.0480347169907,
+   "dx": 4642.83713024475,
+   "colos": 0.0
+  },
+  "q10y | snapshot_q2_age40": {
+   "n": 965098,
+   "death": 1055.2296243490298,
+   "dx": 2713.2995820113606,
+   "colos": 2.6676016321658524
+  },
+  "q10y | death_year_ge41_and_undiagnosed_at_40": {
+   "n": 963678,
+   "death": 1053.0488399652168,
+   "dx": 2710.241387683438,
+   "colos": 2.671532399826498
+  },
+  "q5y | snapshot_q2_age40": {
+   "n": 965098,
+   "death": 808.4153111911951,
+   "dx": 2236.6640486251135,
+   "colos": 5.164494175721015
+  },
+  "q5y | death_year_ge41_and_undiagnosed_at_40": {
+   "n": 963678,
+   "death": 805.7670715736998,
+   "dx": 2232.90352171576,
+   "colos": 5.172104167574647
+  }
+ },
+ "table1_mask_source": "quarterly arm 'none_qr' (row 157 = start of Q2 of age 40), evaluation seeds",
+ "table1_model": {
+  "none": {
+   "death": 1934.4842369464482,
+   "dx": 4641.462335525843,
+   "colos": 0.0
+  },
+  "q10y": {
+   "death": 1040.4998373940582,
+   "dx": 2684.9615197357957,
+   "colos": 2.6639873886585934
+  },
+  "q5y": {
+   "death": 750.0025979302521,
+   "dx": 2129.6590179263935,
+   "colos": 5.152629736813215
+  }
+ },
+ "bootstrap": {
+  "dp_death_lam0.001561_q10y vs q10y": {
+   "n_chunks": 20,
+   "n_resamples": 20000,
+   "rng_seed": 12345,
+   "method": "paired chunk bootstrap (same chunk indices for none, a, b), percentile 95% CI, pooled sums",
+   "deaths": {
+    "gain_pct": 29.33392651890323,
+    "ci95": [
+     25.71422634104682,
+     33.0926789594941
+    ],
+    "boot_se": 1.8774299093157008
+   },
+   "diagnoses": {
+    "gain_pct": 23.59781300687129,
+    "ci95": [
+     21.83013383086701,
+     25.51689078631447
+    ],
+    "boot_se": 0.9391393781106856
+   }
+  },
+  "dp_death_lam0.00069_q5y vs q5y": {
+   "n_chunks": 20,
+   "n_resamples": 20000,
+   "rng_seed": 12345,
+   "method": "paired chunk bootstrap (same chunk indices for none, a, b), percentile 95% CI, pooled sums",
+   "deaths": {
+    "gain_pct": 19.52044961692112,
+    "ci95": [
+     17.268539447586928,
+     21.860958867555027
+    ],
+    "boot_se": 1.1760798340563388
+   },
+   "diagnoses": {
+    "gain_pct": 17.49762154682366,
+    "ci95": [
+     15.662577200307688,
+     19.349462781689947
+    ],
+    "boot_se": 0.9445286167713116
+   }
+  },
+  "dp_death_lam0.001561_q10y vs bestfixed_q10y_54_64_74": {
+   "n_chunks": 20,
+   "n_resamples": 20000,
+   "rng_seed": 12345,
+   "method": "paired chunk bootstrap (same chunk indices for none, a, b), percentile 95% CI, pooled sums",
+   "deaths": {
+    "gain_pct": 16.439586176922315,
+    "ci95": [
+     13.115770839612084,
+     19.843506286474902
+    ],
+    "boot_se": 1.711517494511343
+   },
+   "diagnoses": {
+    "gain_pct": 12.596889262529443,
+    "ci95": [
+     10.849066556527701,
+     14.47007617071954
+    ],
+    "boot_se": 0.918367105407884
+   }
+  },
+  "dp_death_lam0.00069_q5y vs bestfixed_q5y_48_54_60_66_72_78": {
+   "n_chunks": 20,
+   "n_resamples": 20000,
+   "rng_seed": 12345,
+   "method": "paired chunk bootstrap (same chunk indices for none, a, b), percentile 95% CI, pooled sums",
+   "deaths": {
+    "gain_pct": 10.182548737842234,
+    "ci95": [
+     8.658616824151101,
+     11.850144483992926
+    ],
+    "boot_se": 0.8182061793174852
+   },
+   "diagnoses": {
+    "gain_pct": 10.185529683418615,
+    "ci95": [
+     8.812563609222327,
+     11.52550515637974
+    ],
+    "boot_se": 0.7004176621845173
+   }
+  }
+ },
+ "prose": {
+  "colos_fewer_vs_q10y_pct": 11.146759930192196,
+  "colos_fewer_vs_q5y_pct": 8.082952616876838,
+  "colos_fewer_vs_bf10_pct": 6.352527554584131,
+  "colos_fewer_vs_bf5_pct": 6.110849133455121,
+  "mort_lower_vs_q10y_pct": 12.475671467497095,
+  "inc_lower_vs_q10y_pct": 6.789413118527044,
+  "mort_lower_vs_q5y_pct": 13.70314083080041,
+  "inc_lower_vs_q5y_pct": 8.317292627243845,
+  "eff_gain_vs_q10y_pct": 29.333926518903255,
+  "effx_gain_vs_q10y_pct": 23.597813006871316,
+  "eff_gain_vs_q5y_pct": 19.52044961692114,
+  "effx_gain_vs_q5y_pct": 17.497621546823705,
+  "bestfixed_share_of_adaptive_gain_pct": 36.115444617784725,
+  "bestfixed_share_of_adaptive_gain_paired_pct": 36.11544461778471,
+  "model_error_q5y_death_pct": -7.225582253615681,
+  "model_error_q10y_death_pct": -1.395884517936874,
+  "model_error_none_death_pct": -0.5716105816401362,
+  "model_error_q5y_dx_pct": -4.784135139315914,
+  "model_error_q10y_dx_pct": -1.0444133210884887,
+  "model_error_none_dx_pct": -0.03423304862041343,
+  "engine_snapshot_death_reduction_q10y_pct": 45.763433988390055,
+  "engine_snapshot_dx_reduction_q10y_pct": 41.56215130551216,
+  "engine_snapshot_death_reduction_q5y_pct": 58.44916653352505,
+  "engine_snapshot_dx_reduction_q5y_pct": 51.82771702744924,
+  "model_error_none_death_vs_alive_undiagnosed_at_41_pct": -0.5431124364020934,
+  "s11_person_se_death_min": 11.661840333263031,
+  "s11_person_se_death_max": 13.471302589801525,
+  "s11_adaptive_person_se_death_min": 11.661840333263031,
+  "s11_adaptive_person_se_death_max": 13.471302589801525,
+  "s11_adaptive_min_ratio_to_se": 4.37965339406787,
+  "s11_adaptive_max_p_holm": 0.0006445907950975041,
+  "comp_death_q10y": 8.1,
+  "comp_death_adaptive_q10y": 8.299999999999999,
+  "comp_death_q5y": 15.899999999999999,
+  "comp_death_adaptive_q5y": 17.4,
+  "q10y_surv_colos_more_than_adaptive_q10y_pct": 28.795107723459967,
+  "dp_death_lam0.00107_us_colos_fewer_than_us_surv_pct": 8.330908599991115,
+  "dp_death_lam0.001189_surv_colos_fewer_than_us_surv_pct": 19.653840316425608
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "lam": 0.001561,
+ "kernels": "results/dp/kernels_c6b_tau20.npz",
+ "kernel_diff": {
+  "max_dTw_ages_40_80": 0.07005675483936355,
+  "max_dTw_ages_81_99": 0.2350537674054113,
+  "max_dEw_ages_40_80": 0.04736642667677151,
+  "max_dEw_ages_81_99": 0.1460304766982096,
+  "rows_changed": 65387,
+  "rows_changed_ages_40_80": 4847,
+  "person_years_excluded": 1246834,
+  "person_years_total": 154854388
+ },
+ "table1_model": {
+  "none": {
+   "base_death": 1934.4842369464482,
+   "tau20_death": 1934.4876473039917,
+   "base_inc": 4641.462335525843,
+   "tau20_inc": 4641.4751508473355
+  },
+  "q10y": {
+   "base_death": 1040.4998373940582,
+   "tau20_death": 1054.2465022846038,
+   "base_inc": 2684.9615197357957,
+   "tau20_inc": 2707.2820112407235
+  },
+  "q5y": {
+   "base_death": 750.0025979302521,
+   "tau20_death": 757.3338421107844,
+   "base_inc": 2129.6590179263935,
+   "tau20_inc": 2142.157817296854
+  }
+ },
+ "in_model": {
+  "headline": {
+   "1": {
+    "objective": -0.012290776450847635,
+    "death": 0.00815655937670302,
+    "inc": 0.023065468635630193,
+    "colos": 2.648441431226535,
+    "gap": 0.006984401184950156,
+    "paths": {
+     "all_normal": [
+      49,
+      69,
+      78
+     ],
+     "adenoma_then_normal": [
+      49,
+      58,
+      67,
+      75
+     ],
+     "multi_then_normal": [
+      49,
+      50,
+      57,
+      64,
+      75
+     ],
+     "advad_then_normal": [
+      49,
+      52,
+      64,
+      75
+     ],
+     "adenoma_adenoma": [
+      49,
+      58,
+      67,
+      75
+     ],
+     "advad_advad": [
+      49,
+      52,
+      53,
+      61,
+      67,
+      75
+     ]
+    }
+   },
+   "2": {
+    "objective": -0.012715231846701725,
+    "death": 0.009453194277656328,
+    "inc": 0.02487824371635983,
+    "colos": 2.089710165948362,
+    "gap": 0.007228200015343727,
+    "paths": {
+     "all_normal": [
+      58,
+      73
+     ],
+     "adenoma_then_normal": [
+      58,
+      63,
+      73,
+      80
+     ],
+     "multi_then_normal": [
+      58,
+      59,
+      63,
+      69,
+      74,
+      79
+     ],
+     "advad_then_normal": [
+      58,
+      63,
+      73,
+      80
+     ],
+     "adenoma_adenoma": [
+      58,
+      63,
+      69,
+      76,
+      80
+     ],
+     "advad_advad": [
+      58,
+      63,
+      67,
+      71,
+      76,
+      80
+     ]
+    }
+   }
+  },
+  "tau20": {
+   "1": {
+    "objective": -0.012331119392618505,
+    "death": 0.008203588683981803,
+    "inc": 0.023157519009683526,
+    "colos": 2.64415804525093,
+    "gap": 0.0070024714123778625,
+    "paths": {
+     "all_normal": [
+      49,
+      69,
+      78
+     ],
+     "adenoma_then_normal": [
+      49,
+      58,
+      67,
+      75
+     ],
+     "multi_then_normal": [
+      49,
+      53,
+      61,
+      67,
+      75
+     ],
+     "advad_then_normal": [
+      49,
+      52,
+      64,
+      75
+     ],
+     "adenoma_adenoma": [
+      49,
+      58,
+      67,
+      75
+     ],
+     "advad_advad": [
+      49,
+      52,
+      53,
+      61,
+      67,
+      75
+     ]
+    }
+   },
+   "2": {
+    "objective": -0.012796699333723478,
+    "death": 0.009536690959639403,
+    "inc": 0.025036337675424063,
+    "colos": 2.0884102332377177,
+    "gap": 0.007281498189864758,
+    "paths": {
+     "all_normal": [
+      58,
+      73
+     ],
+     "adenoma_then_normal": [
+      58,
+      63,
+      73,
+      80
+     ],
+     "multi_then_normal": [
+      58,
+      59,
+      63,
+      70,
+      74,
+      79
+     ],
+     "advad_then_normal": [
+      58,
+      63,
+      73,
+      80
+     ],
+     "adenoma_adenoma": [
+      58,
+      63,
+      69,
+      76,
+      80
+     ],
+     "advad_advad": [
+      58,
+      63,
+      67,
+      71,
+      76,
+      80
+     ]
+    }
+   }
+  }
+ },
+ "pooled": {
+  "headline": {
+   "objective": -0.01250300414877468,
+   "death": 0.008804876827179675,
+   "inc": 0.02397185617599501,
+   "colos": 2.369075798587448,
+   "gap": 0.007106300600146942
+  },
+  "tau20": {
+   "objective": -0.012563909363170991,
+   "death": 0.008870139821810603,
+   "inc": 0.024096928342553794,
+   "colos": 2.366284139244324,
+   "gap": 0.0071419848011213104
+  }
+ },
+ "cross_evaluation": {
+  "policy headline on kernels base": {
+   "death": 0.008804876827179675,
+   "inc": 0.02397185617599501,
+   "colos": 2.369075798587448,
+   "objective": -0.01250300414877468
+  },
+  "policy headline on kernels tau20": {
+   "death": 0.008866266230901395,
+   "inc": 0.024079996220952807,
+   "colos": 2.369073142442967,
+   "objective": -0.012564389406254872
+  },
+  "policy tau20 on kernels base": {
+   "death": 0.008809788567604152,
+   "inc": 0.0239908416451423,
+   "colos": 2.3662836584615548,
+   "objective": -0.01250355735846265
+  },
+  "policy tau20 on kernels tau20": {
+   "death": 0.008870139821810603,
+   "inc": 0.024096928342553794,
+   "colos": 2.366284139244324,
+   "objective": -0.012563909363170991
+  }
+ },
+ "engine": {
+  "none": {
+   "n": 200000,
+   "n_chunks": 4,
+   "crc_death_per_100k": 1873.5000000000002,
+   "comp_death_per_100k": 1.0,
+   "incidence_per_100k": 4535.0,
+   "screen_detected_per_100k": 0.0,
+   "symptom_detected_per_100k": 4662.0,
+   "colos_per_person": 0.0,
+   "policy_colos_per_person": 0.0,
+   "total_colos_per_person": 0.04901,
+   "life_years_from40": 37.425875,
+   "cost_per_person": 2719.2370125,
+   "crc_death_se": 31.27698834606688,
+   "incidence_se": 53.225933528685054,
+   "colos_se": 0.0,
+   "life_years_se": 0.02488200336923624
+  },
+  "q10y": {
+   "n": 200000,
+   "n_chunks": 4,
+   "crc_death_per_100k": 1029.0,
+   "comp_death_per_100k": 8.5,
+   "incidence_per_100k": 2720.0,
+   "screen_detected_per_100k": 537.0,
+   "symptom_detected_per_100k": 2254.0,
+   "colos_per_person": 2.57612,
+   "policy_colos_per_person": 2.57612,
+   "total_colos_per_person": 2.59989,
+   "life_years_from40": 37.54886,
+   "cost_per_person": 4634.2867275,
+   "crc_death_se": 22.634781495153288,
+   "incidence_se": 3.366501646120693,
+   "colos_se": 0.0014091841611372272,
+   "life_years_se": 0.025641253219502783,
+   "deaths_averted_per_100k": 844.5000000000002,
+   "cases_averted_per_100k": 1815.0,
+   "death_reduction_pct": 45.07606084867896,
+   "incidence_reduction_pct": 40.022050716648295,
+   "deaths_averted_per_1000_colos": 3.2781857987981935,
+   "cases_averted_per_1000_colos": 7.045479247861124,
+   "lyg_per_1000": 122.9849999999999,
+   "paired_death_diff_vs_none": -844.5,
+   "paired_death_diff_se": 40.111303477531976,
+   "paired_inc_diff_vs_none": -1815.0,
+   "paired_inc_diff_se": 51.951900831442096
+  },
+  "dp_death_lam0.001561_q10y": {
+   "n": 200000,
+   "n_chunks": 4,
+   "crc_death_per_100k": 940.0,
+   "comp_death_per_100k": 6.499999999999999,
+   "incidence_per_100k": 2535.5,
+   "screen_detected_per_100k": 662.5,
+   "symptom_detected_per_100k": 1952.9999999999998,
+   "colos_per_person": 2.287215,
+   "policy_colos_per_person": 2.287215,
+   "total_colos_per_person": 2.30787,
+   "life_years_from40": 37.507635,
+   "cost_per_person": 4291.04682125,
+   "crc_death_se": 9.626352718795754,
+   "incidence_se": 7.632168761236874,
+   "colos_se": 0.0015235129361664428,
+   "life_years_se": 0.016693905824182887,
+   "deaths_averted_per_100k": 933.5000000000002,
+   "cases_averted_per_100k": 1999.5,
+   "death_reduction_pct": 49.82652788897786,
+   "incidence_reduction_pct": 44.090407938258,
+   "deaths_averted_per_1000_colos": 4.081382817094152,
+   "cases_averted_per_1000_colos": 8.742072782838516,
+   "lyg_per_1000": 81.76000000000272,
+   "paired_death_diff_vs_none": -933.5,
+   "paired_death_diff_se": 39.617967304410435,
+   "paired_inc_diff_vs_none": -1999.5,
+   "paired_inc_diff_se": 54.932534379303256
+  },
+  "tau20_lam0.001561": {
+   "n": 200000,
+   "n_chunks": 4,
+   "crc_death_per_100k": 901.0000000000001,
+   "comp_death_per_100k": 5.5,
+   "incidence_per_100k": 2470.5,
+   "screen_detected_per_100k": 628.0,
+   "symptom_detected_per_100k": 1914.4999999999998,
+   "colos_per_person": 2.284815,
+   "policy_colos_per_person": 2.284815,
+   "total_colos_per_person": 2.30496,
+   "life_years_from40": 37.49616,
+   "cost_per_person": 4234.51953375,
+   "crc_death_se": 10.503967504392515,
+   "incidence_se": 20.902551678363736,
+   "colos_se": 0.004679325984227474,
+   "life_years_se": 0.04582689094116479,
+   "deaths_averted_per_100k": 972.5000000000001,
+   "cases_averted_per_100k": 2064.5,
+   "death_reduction_pct": 51.908193221243664,
+   "incidence_reduction_pct": 45.52370452039691,
+   "deaths_averted_per_1000_colos": 4.256362112468625,
+   "cases_averted_per_1000_colos": 9.03574249993982,
+   "lyg_per_1000": 70.28500000000548,
+   "paired_death_diff_vs_none": -972.5,
+   "paired_death_diff_se": 32.877297131404625,
+   "paired_inc_diff_vs_none": -2064.5,
+   "paired_inc_diff_se": 34.267331381360876,
+   "paired_vs_headline_death": {
+    "mean": -38.99999999999997,
+    "se": 11.26942766958464,
+    "n_chunks": 4
+   },
+   "paired_vs_headline_dx": {
+    "mean": -65.0,
+    "se": 22.397916569776456,
+    "n_chunks": 4
+   },
+   "paired_vs_headline_colos": {
+    "mean": -0.0023999999999999577,
+    "se": 0.004326160730563175,
+    "n_chunks": 4
+   }
+  }
+ }
+}

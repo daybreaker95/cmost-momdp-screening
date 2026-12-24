@@ -1,0 +1,36 @@
+{
+ "kernels": "results/dp/kernels_c6b.npz",
+ "objective": "inc",
+ "rows": [
+  {
+   "obj": "inc",
+   "lam": 0.005125,
+   "sex": 1,
+   "path": "results/dp/policies/c6bhiobs_inc_lam0.005125_sex1.npz",
+   "death": 0.00915876976575723,
+   "inc": 0.026950318284802047,
+   "comp": 0.00032508668441704993,
+   "ly": 37.32668821364391,
+   "colos": 4.623384760715362,
+   "objective": -0.05980393494922553,
+   "n_nodes_max": 379571,
+   "gap": 0.02045785843460539,
+   "solve_sec": 612.8808517456055
+  },
+  {
+   "obj": "inc",
+   "lam": 0.005125,
+   "sex": 2,
+   "path": "results/dp/policies/c6bhiobs_inc_lam0.005125_sex2.npz",
+   "death": 0.010355982237090739,
+   "inc": 0.027967337888535237,
+   "comp": 6.795849116134299e-05,
+   "ly": 41.747938146426534,
+   "colos": 5.033523193273081,
+   "objective": -0.06412012649115055,
+   "n_nodes_max": 250488,
+   "gap": 0.02396765127688761,
+   "solve_sec": 667.5431604385376
+  }
+ ]
+}

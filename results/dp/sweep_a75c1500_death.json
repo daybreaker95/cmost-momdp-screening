@@ -1,0 +1,44 @@
+{
+ "kernels": "results/dp/kernels_c6b.npz",
+ "objective": "death",
+ "design": "a75",
+ "age_max": 75,
+ "surv_only_after": null,
+ "cap": 1500,
+ "rounds": 4,
+ "rollouts": 300,
+ "rows": [
+  {
+   "design": "a75",
+   "lam": 0.001561,
+   "sex": 1,
+   "cap": 1500,
+   "path": "results/dp/policies/a75c1500_death_lam0.001561_sex1.npz",
+   "death": 0.008327095074148671,
+   "inc": 0.023003411844876313,
+   "comp": 8.071955756403982e-05,
+   "ly": 37.4247142165913,
+   "colos": 2.7328191583404147,
+   "objective": -0.01259302578031807,
+   "n_nodes_max": 136767,
+   "gap": 0.006375339295146979,
+   "solve_sec": 110.90073323249817
+  },
+  {
+   "design": "a75",
+   "lam": 0.001561,
+   "sex": 2,
+   "cap": 1500,
+   "path": "results/dp/policies/a75c1500_death_lam0.001561_sex2.npz",
+   "death": 0.009927268579456092,
+   "inc": 0.025448237558768627,
+   "comp": 6.229372436259812e-05,
+   "ly": 41.66742468035138,
+   "colos": 2.0532031081250763,
+   "objective": -0.01313231863123933,
+   "n_nodes_max": 11695,
+   "gap": 0.006615541155979829,
+   "solve_sec": 125.50457668304443
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "kernels": "results/dp/kernels_abl_c3.npz",
+ "objective": "death",
+ "rows": [
+  {
+   "obj": "death",
+   "lam": 0.001561,
+   "sex": 1,
+   "path": "results/dp/policies/ablc3_death_lam0.001561_sex1.npz",
+   "death": 0.00876548610688581,
+   "inc": 0.024574606618273997,
+   "comp": 7.024669236412638e-05,
+   "ly": 37.44667855958246,
+   "colos": 2.0784594705755732,
+   "objective": -0.012009961340454288,
+   "n_nodes_max": 171037,
+   "gap": 0.0068039016327990426,
+   "solve_sec": 29.407453060150146
+  },
+  {
+   "obj": "death",
+   "lam": 0.001561,
+   "sex": 2,
+   "path": "results/dp/policies/ablc3_death_lam0.001561_sex2.npz",
+   "death": 0.008038230834774738,
+   "inc": 0.02184827682414276,
+   "comp": 9.293417888614791e-05,
+   "ly": 41.70329118642569,
+   "colos": 2.8753181204061513,
+   "objective": -0.012526602420728745,
+   "n_nodes_max": 249969,
+   "gap": 0.007239946739374715,
+   "solve_sec": 45.01300263404846
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "other_runs": "e8_runs_rl",
+ "fields": [
+  "crc",
+  "dx",
+  "death_year",
+  "death_time",
+  "dx_year",
+  "dx_stage",
+  "sex",
+  "risk",
+  "colos",
+  "total_colos"
+ ],
+ "tags": {
+  "rl_aiim_e1b_lam0.00205_deaths_final_it0": {
+   "chunks_compared": 20,
+   "chunks_identical": 20
+  }
+ }
+}

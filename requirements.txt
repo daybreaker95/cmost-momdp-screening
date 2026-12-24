@@ -1,0 +1,10 @@
+# Versions used for the paper. Keep numpy exactly:
+# Generator streams are not frozen across versions.
+numpy==2.3.5
+scipy==1.16.3
+pandas==2.3.3
+matplotlib==3.10.8
+# Only for refitting the neural learner (cmost_rl/experiments/e1c_neural_offline.py,
+# e1d_nfq_sensitivity.py; the refits of the paper used 2.11.0 on CPU). Evaluating the
+# released learner policies does not need it.
+# torch>=2.4

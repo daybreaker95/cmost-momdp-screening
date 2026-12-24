@@ -1,0 +1,684 @@
+{
+ "b1": {
+  "n": 400000,
+  "n_chunks": 8,
+  "arm": {
+   "n": 400000,
+   "colos_per_person": 2.2861275,
+   "crc_deaths_per_100k": 920.2500000000001,
+   "crc_dx_per_100k": 2543.5,
+   "decisions": 13682315,
+   "fallback_wait": 0,
+   "impossible_obs": 0
+  },
+  "by_sex": {
+   "men": {
+    "n_sex": 199547,
+    "n_first_colonoscopy": 184391,
+    "first_age": {
+     "49": 184391
+    },
+    "first_finding": {
+     "normal": 159400,
+     "1-2 early adenomas": 18241,
+     ">=3 early adenomas": 2276,
+     "advanced adenoma": 4240,
+     "cancer or complication death": 234
+    },
+    "n_negative_first": 159400,
+    "index_age": 49,
+    "second_age": {
+     "69": 125766
+    },
+    "interval_years": 20,
+    "intervals": [
+     {
+      "years": "0-5",
+      "dx": 53,
+      "person_years": 789554.0,
+      "rate_per_100k_py": 6.71265043302928,
+      "noscreen_rate_per_100k_py": 44.273535932248336,
+      "expected": 349.5979225378294,
+      "sir": 0.1516027315473105,
+      "sir_lo": 0.11385448224791174,
+      "sir_hi": 0.2018663451699763,
+      "crc_deaths": 6,
+      "expected_crc_deaths": 80.44529053944478,
+      "smr": 0.07458485089388815,
+      "smr_lo": 0.032666900465034066,
+      "smr_hi": 0.17029163782520274,
+      "cum_dx_per_100k": 33.249686323713924,
+      "cum_dx_se": 4.567195664542357,
+      "noscreen_cum_dx_per_100k": 218.83141855842092
+     },
+     {
+      "years": "5-10",
+      "dx": 216,
+      "person_years": 763764.0,
+      "rate_per_100k_py": 28.280987320690688,
+      "noscreen_rate_per_100k_py": 63.60622296025634,
+      "expected": 485.8207776146172,
+      "sir": 0.4446084028364559,
+      "sir_lo": 0.3800132234548893,
+      "sir_hi": 0.5201835611813918,
+      "crc_deaths": 53,
+      "expected_crc_deaths": 140.2719876929362,
+      "smr": 0.3778373777380284,
+      "smr_lo": 0.2770805115956437,
+      "smr_hi": 0.5152332193766387,
+      "cum_dx_per_100k": 168.75784190715183,
+      "cum_dx_se": 10.289347218856165,
+      "noscreen_cum_dx_per_100k": 522.1620977483113
+     },
+     {
+      "years": "10-15",
+      "dx": 358,
+      "person_years": 726942.0,
+      "rate_per_100k_py": 49.2473952529913,
+      "noscreen_rate_per_100k_py": 103.8463839205599,
+      "expected": 754.9269544164725,
+      "sir": 0.47421806560969765,
+      "sir_lo": 0.4192868950040106,
+      "sir_hi": 0.5363458205591005,
+      "crc_deaths": 107,
+      "expected_crc_deaths": 253.10604949874119,
+      "smr": 0.4227476988871108,
+      "smr_lo": 0.33875697181652387,
+      "smr_hi": 0.527562919092164,
+      "cum_dx_per_100k": 393.3500627352572,
+      "cum_dx_se": 15.708888363298515,
+      "noscreen_cum_dx_per_100k": 992.3246504926415
+     },
+     {
+      "years": "15-20",
+      "dx": 544,
+      "person_years": 673234.0,
+      "rate_per_100k_py": 80.80399979799,
+      "noscreen_rate_per_100k_py": 146.88700581071524,
+      "expected": 988.9602771957632,
+      "sir": 0.5500726495734833,
+      "sir_lo": 0.4966213973328632,
+      "sir_hi": 0.6092768483875582,
+      "crc_deaths": 187,
+      "expected_crc_deaths": 338.2941311082185,
+      "smr": 0.5527734087121354,
+      "smr_lo": 0.4643370295796116,
+      "smr_hi": 0.6580531422528835,
+      "cum_dx_per_100k": 734.6298619824341,
+      "cum_dx_se": 21.467928020412387,
+      "noscreen_cum_dx_per_100k": 1606.5692758521695
+     }
+    ],
+    "total": {
+     "dx": 1171,
+     "expected": 2579.3059317646826,
+     "sir": 0.4539981029698317,
+     "sir_lo": 0.4243031423769454,
+     "sir_hi": 0.485771272740414,
+     "person_years": 2953494.0,
+     "crc_deaths_in_interval": 353,
+     "expected_crc_deaths": 812.1174588393405,
+     "smr": 0.43466618794835343,
+     "smr_lo": 0.3845888604577943,
+     "smr_hi": 0.4912640858101179,
+     "cum_crc_deaths_per_100k": 221.45545796737764,
+     "noscreen_cum_dx_per_100k": 1606.5692758521695,
+     "noscreen_cum_crc_deaths_per_100k": 507.5372257159417,
+     "cum_dx_per_100k": 734.6298619824341,
+     "crc_deaths_from_interval_cancers_per_100k": 283.5633626097867,
+     "crc_deaths_from_interval_cancers": 452
+    },
+    "second_exam": {
+     "n": 125766,
+     "findings": {
+      "normal": 93377,
+      "1-2 early adenomas": 24946,
+      ">=3 early adenomas": 2272,
+      "advanced adenoma": 4713,
+      "cancer or complication death": 458
+     },
+     "cancer_detected": 453,
+     "cancer_per_100k_examined": 360.192738896045,
+     "advanced_adenoma_pct": 3.7474357139449452,
+     "any_adenoma_pct": 25.389214891147052
+    }
+   },
+   "women": {
+    "n_sex": 200453,
+    "n_first_colonoscopy": 184399,
+    "first_age": {
+     "58": 184399
+    },
+    "first_finding": {
+     "normal": 160707,
+     "1-2 early adenomas": 16926,
+     ">=3 early adenomas": 1742,
+     "advanced adenoma": 4567,
+     "cancer or complication death": 457
+    },
+    "n_negative_first": 160707,
+    "index_age": 58,
+    "second_age": {
+     "73": 133371
+    },
+    "interval_years": 15,
+    "intervals": [
+     {
+      "years": "0-5",
+      "dx": 73,
+      "person_years": 794278.0,
+      "rate_per_100k_py": 9.190736744565505,
+      "noscreen_rate_per_100k_py": 81.30385006691087,
+      "expected": 645.8779755867187,
+      "sir": 0.11302444542049363,
+      "sir_lo": 0.08886821384908826,
+      "sir_hi": 0.14374684388619793,
+      "crc_deaths": 9,
+      "expected_crc_deaths": 167.43766876220513,
+      "smr": 0.053751345599428964,
+      "smr_lo": 0.0275471263855159,
+      "smr_hi": 0.1048823428373414,
+      "cum_dx_per_100k": 45.42428145631491,
+      "cum_dx_se": 5.316510012207017,
+      "noscreen_cum_dx_per_100k": 400.6583791744272
+     },
+     {
+      "years": "5-10",
+      "dx": 280,
+      "person_years": 760351.0,
+      "rate_per_100k_py": 36.825097882425354,
+      "noscreen_rate_per_100k_py": 100.83723717494397,
+      "expected": 766.7549172914596,
+      "sir": 0.36517535614781865,
+      "sir_lo": 0.3191951846568704,
+      "sir_hi": 0.4177789864876518,
+      "crc_deaths": 82,
+      "expected_crc_deaths": 261.12140209332216,
+      "smr": 0.31403017654866155,
+      "smr_lo": 0.24595768534678905,
+      "smr_hi": 0.40094275421457554,
+      "cum_dx_per_100k": 219.6544021106735,
+      "cum_dx_se": 11.69102417944205,
+      "noscreen_cum_dx_per_100k": 874.4098410360808
+     },
+     {
+      "years": "10-15",
+      "dx": 488,
+      "person_years": 709840.0,
+      "rate_per_100k_py": 68.74788684774033,
+      "noscreen_rate_per_100k_py": 146.29473314206925,
+      "expected": 1038.4733505911981,
+      "sir": 0.4699205807469049,
+      "sir_lo": 0.4228856397023554,
+      "sir_hi": 0.5221869259143784,
+      "crc_deaths": 139,
+      "expected_crc_deaths": 361.66524904929327,
+      "smr": 0.38433330369834606,
+      "smr_lo": 0.3171494543324119,
+      "smr_hi": 0.4657491485918326,
+      "cum_dx_per_100k": 523.3126123939841,
+      "cum_dx_se": 18.04526249634428,
+      "noscreen_cum_dx_per_100k": 1514.3803872309093
+     }
+    ],
+    "total": {
+     "dx": 841,
+     "expected": 2451.1062434693763,
+     "sir": 0.34311038219608997,
+     "sir_lo": 0.31765692443134075,
+     "sir_hi": 0.37060339415390986,
+     "person_years": 2264469.0,
+     "crc_deaths_in_interval": 230,
+     "expected_crc_deaths": 790.2243199048206,
+     "smr": 0.2910565952054001,
+     "smr_lo": 0.2518378236166355,
+     "smr_hi": 0.336382916576969,
+     "cum_crc_deaths_per_100k": 143.11759910893738,
+     "noscreen_cum_dx_per_100k": 1514.3803872309093,
+     "noscreen_cum_crc_deaths_per_100k": 489.99436912548185,
+     "cum_dx_per_100k": 523.3126123939841,
+     "crc_deaths_from_interval_cancers_per_100k": 200.98688918342077,
+     "crc_deaths_from_interval_cancers": 323
+    },
+    "second_exam": {
+     "n": 133371,
+     "findings": {
+      "normal": 113027,
+      "1-2 early adenomas": 16717,
+      ">=3 early adenomas": 594,
+      "advanced adenoma": 2640,
+      "cancer or complication death": 393
+     },
+     "cancer_detected": 385,
+     "cancer_per_100k_examined": 288.6684511625466,
+     "advanced_adenoma_pct": 1.979440807971748,
+     "any_adenoma_pct": 14.959024075698615
+    }
+   }
+  }
+ },
+ "b2": {
+  "rule_50_then_55": {
+   "n": 250000,
+   "baseline_age": 50,
+   "followup_age": 55,
+   "by_sex": {
+    "men": {
+     "examined": 114490,
+     "baseline_prevalence_pct": {
+      "normal": 85.56817189274173,
+      "1-2 early adenomas": 10.40527556991877,
+      ">=3 early adenomas": 1.3975019652371385,
+      "advanced adenoma": 2.4823128657524673
+     },
+     "baseline_cancer_or_complication_pct": 0.14673770634989955,
+     "findings": {
+      "normal": {
+       "n_baseline": 97967,
+       "n_followed": 94910,
+       "interval_crc": 35,
+       "cancer_at_followup": 80,
+       "advanced_adenoma_at_followup": 496,
+       "advanced_neoplasia_pct": 0.6437677800021073,
+       "advanced_neoplasia_se_pct": 0.025960089694266827,
+       "rr_vs_normal": 1.0,
+       "rr_lo": 1.0,
+       "rr_hi": 1.0,
+       "any_adenoma_at_followup_pct": 9.61475625823452,
+       "crc_pct": 0.12116742176799072
+      },
+      "1-2 early adenomas": {
+       "n_baseline": 11913,
+       "n_followed": 11571,
+       "interval_crc": 10,
+       "cancer_at_followup": 17,
+       "advanced_adenoma_at_followup": 252,
+       "advanced_neoplasia_pct": 2.411200414830179,
+       "advanced_neoplasia_se_pct": 0.14260383203760302,
+       "rr_vs_normal": 3.745450595278761,
+       "rr_lo": 3.2551615710621786,
+       "rr_hi": 4.309586438468697,
+       "any_adenoma_at_followup_pct": 29.331372718622955,
+       "crc_pct": 0.233341975628727
+      },
+      ">=3 early adenomas": {
+       "n_baseline": 1600,
+       "n_followed": 1551,
+       "interval_crc": 6,
+       "cancer_at_followup": 5,
+       "advanced_adenoma_at_followup": 175,
+       "advanced_neoplasia_pct": 11.992263056092844,
+       "advanced_neoplasia_se_pct": 0.8249072129611479,
+       "rr_vs_normal": 18.628243644087917,
+       "rr_lo": 15.933083129946182,
+       "rr_hi": 21.779304007477048,
+       "any_adenoma_at_followup_pct": 87.70226537216828,
+       "crc_pct": 0.7092198581560284
+      },
+      "advanced adenoma": {
+       "n_baseline": 2842,
+       "n_followed": 2762,
+       "interval_crc": 3,
+       "cancer_at_followup": 9,
+       "advanced_adenoma_at_followup": 170,
+       "advanced_neoplasia_pct": 6.589427950760318,
+       "advanced_neoplasia_se_pct": 0.4720739497499327,
+       "rr_vs_normal": 10.2357218789961,
+       "rr_lo": 8.712432915525905,
+       "rr_hi": 12.025343942385499,
+       "any_adenoma_at_followup_pct": 52.95396882928598,
+       "crc_pct": 0.4344677769732078
+      }
+     }
+    },
+    "women": {
+     "examined": 119635,
+     "baseline_prevalence_pct": {
+      "normal": 91.92543987963388,
+      "1-2 early adenomas": 6.213900614368705,
+      ">=3 early adenomas": 0.37280060183056796,
+      "advanced adenoma": 1.3783591758264722
+     },
+     "baseline_cancer_or_complication_pct": 0.10949972834036863,
+     "findings": {
+      "normal": {
+       "n_baseline": 109975,
+       "n_followed": 107947,
+       "interval_crc": 34,
+       "cancer_at_followup": 64,
+       "advanced_adenoma_at_followup": 366,
+       "advanced_neoplasia_pct": 0.4298405699093073,
+       "advanced_neoplasia_se_pct": 0.019911914297013108,
+       "rr_vs_normal": 1.0,
+       "rr_lo": 1.0,
+       "rr_hi": 1.0,
+       "any_adenoma_at_followup_pct": 5.371919972570496,
+       "crc_pct": 0.09078529278256922
+      },
+      "1-2 early adenomas": {
+       "n_baseline": 7434,
+       "n_followed": 7288,
+       "interval_crc": 3,
+       "cancer_at_followup": 7,
+       "advanced_adenoma_at_followup": 162,
+       "advanced_neoplasia_pct": 2.3600439077936337,
+       "advanced_neoplasia_se_pct": 0.17781551306536011,
+       "rr_vs_normal": 5.4905099076422275,
+       "rr_lo": 4.616641374773663,
+       "rr_hi": 6.529790078700967,
+       "any_adenoma_at_followup_pct": 26.67124227865477,
+       "crc_pct": 0.13721185510428102
+      },
+      ">=3 early adenomas": {
+       "n_baseline": 446,
+       "n_followed": 438,
+       "interval_crc": 1,
+       "cancer_at_followup": 2,
+       "advanced_adenoma_at_followup": 30,
+       "advanced_neoplasia_pct": 7.534246575342466,
+       "advanced_neoplasia_se_pct": 1.2611690833488378,
+       "rr_vs_normal": 17.52800247992442,
+       "rr_lo": 12.470686184986105,
+       "rr_hi": 24.636244259447615,
+       "any_adenoma_at_followup_pct": 74.37070938215103,
+       "crc_pct": 0.684931506849315
+      },
+      "advanced adenoma": {
+       "n_baseline": 1649,
+       "n_followed": 1615,
+       "interval_crc": 4,
+       "cancer_at_followup": 3,
+       "advanced_adenoma_at_followup": 50,
+       "advanced_neoplasia_pct": 3.5294117647058822,
+       "advanced_neoplasia_se_pct": 0.4591582209514862,
+       "rr_vs_normal": 8.210978701825558,
+       "rr_lo": 6.263903056883885,
+       "rr_hi": 10.763284589428586,
+       "any_adenoma_at_followup_pct": 39.47858472998138,
+       "crc_pct": 0.43343653250773995
+      }
+     }
+    },
+    "both": {
+     "examined": 234125,
+     "baseline_prevalence_pct": {
+      "normal": 88.81665776828618,
+      "1-2 early adenomas": 8.263534436732515,
+      ">=3 early adenomas": 0.8738921516284036,
+      "advanced adenoma": 1.9182060864922583
+     },
+     "baseline_cancer_or_complication_pct": 0.12770955686065136,
+     "findings": {
+      "normal": {
+       "n_baseline": 207942,
+       "n_followed": 202857,
+       "interval_crc": 69,
+       "cancer_at_followup": 144,
+       "advanced_adenoma_at_followup": 862,
+       "advanced_neoplasia_pct": 0.5299299506548948,
+       "advanced_neoplasia_se_pct": 0.016119829557322538,
+       "rr_vs_normal": 1.0,
+       "rr_lo": 1.0,
+       "rr_hi": 1.0,
+       "any_adenoma_at_followup_pct": 7.356944197881531,
+       "crc_pct": 0.10500007394371405
+      },
+      "1-2 early adenomas": {
+       "n_baseline": 19347,
+       "n_followed": 18859,
+       "interval_crc": 13,
+       "cancer_at_followup": 24,
+       "advanced_adenoma_at_followup": 414,
+       "advanced_neoplasia_pct": 2.391431146932499,
+       "advanced_neoplasia_se_pct": 0.11125347447678018,
+       "rr_vs_normal": 4.51273068068173,
+       "rr_lo": 4.046927488338455,
+       "rr_hi": 5.032148032068479,
+       "any_adenoma_at_followup_pct": 28.30308818847501,
+       "crc_pct": 0.19619279919401877
+      },
+      ">=3 early adenomas": {
+       "n_baseline": 2046,
+       "n_followed": 1989,
+       "interval_crc": 7,
+       "cancer_at_followup": 7,
+       "advanced_adenoma_at_followup": 205,
+       "advanced_neoplasia_pct": 11.010558069381599,
+       "advanced_neoplasia_se_pct": 0.7018697351772877,
+       "rr_vs_normal": 20.777383984005052,
+       "rr_lo": 18.09124632367723,
+       "rr_hi": 23.862351852110667,
+       "any_adenoma_at_followup_pct": 84.76286579212916,
+       "crc_pct": 0.7038712921065863
+      },
+      "advanced adenoma": {
+       "n_baseline": 4491,
+       "n_followed": 4377,
+       "interval_crc": 7,
+       "cancer_at_followup": 12,
+       "advanced_adenoma_at_followup": 220,
+       "advanced_neoplasia_pct": 5.460360977838703,
+       "advanced_neoplasia_se_pct": 0.3434229968391087,
+       "rr_vs_normal": 10.303929738431867,
+       "rr_lo": 8.985323291550436,
+       "rr_hi": 11.81604318615681,
+       "any_adenoma_at_followup_pct": 47.986270022883296,
+       "crc_pct": 0.4340872743888508
+      }
+     }
+    }
+   }
+  },
+  "rule_60_then_65": {
+   "n": 250000,
+   "baseline_age": 60,
+   "followup_age": 65,
+   "by_sex": {
+    "men": {
+     "examined": 105370,
+     "baseline_prevalence_pct": {
+      "normal": 76.22093575021353,
+      "1-2 early adenomas": 16.30255290879757,
+      ">=3 early adenomas": 2.192274841036348,
+      "advanced adenoma": 4.962513049255006
+     },
+     "baseline_cancer_or_complication_pct": 0.321723450697542,
+     "findings": {
+      "normal": {
+       "n_baseline": 80314,
+       "n_followed": 75016,
+       "interval_crc": 58,
+       "cancer_at_followup": 131,
+       "advanced_adenoma_at_followup": 576,
+       "advanced_neoplasia_pct": 1.0197824464114322,
+       "advanced_neoplasia_se_pct": 0.036681831923436284,
+       "rr_vs_normal": 1.0,
+       "rr_lo": 1.0,
+       "rr_hi": 1.0,
+       "any_adenoma_at_followup_pct": 13.246084473972092,
+       "crc_pct": 0.25194625146635385
+      },
+      "1-2 early adenomas": {
+       "n_baseline": 17178,
+       "n_followed": 16096,
+       "interval_crc": 19,
+       "cancer_at_followup": 26,
+       "advanced_adenoma_at_followup": 338,
+       "advanced_neoplasia_pct": 2.379473161033797,
+       "advanced_neoplasia_se_pct": 0.12013014386454683,
+       "rr_vs_normal": 2.333314492132174,
+       "rr_lo": 2.0663636450946856,
+       "rr_hi": 2.6347523738710334,
+       "any_adenoma_at_followup_pct": 35.23045344280649,
+       "crc_pct": 0.27957256461232605
+      },
+      ">=3 early adenomas": {
+       "n_baseline": 2310,
+       "n_followed": 2163,
+       "interval_crc": 4,
+       "cancer_at_followup": 17,
+       "advanced_adenoma_at_followup": 334,
+       "advanced_neoplasia_pct": 16.412390198797965,
+       "advanced_neoplasia_se_pct": 0.796395157157587,
+       "rr_vs_normal": 16.094011283046118,
+       "rr_lo": 14.29712826045163,
+       "rr_hi": 18.116729070361835,
+       "any_adenoma_at_followup_pct": 81.79712830013895,
+       "crc_pct": 0.970873786407767
+      },
+      "advanced adenoma": {
+       "n_baseline": 5229,
+       "n_followed": 4891,
+       "interval_crc": 17,
+       "cancer_at_followup": 25,
+       "advanced_adenoma_at_followup": 463,
+       "advanced_neoplasia_pct": 10.325086894295644,
+       "advanced_neoplasia_se_pct": 0.4350944149013049,
+       "rr_vs_normal": 10.124793705391921,
+       "rr_lo": 9.08291754514521,
+       "rr_hi": 11.286180576585318,
+       "any_adenoma_at_followup_pct": 59.21214608124743,
+       "crc_pct": 0.8587200981394398
+      }
+     }
+    },
+    "women": {
+     "examined": 113745,
+     "baseline_prevalence_pct": {
+      "normal": 85.9501516550178,
+      "1-2 early adenomas": 9.871203129807904,
+      ">=3 early adenomas": 1.110378478174865,
+      "advanced adenoma": 2.818585432326696
+     },
+     "baseline_cancer_or_complication_pct": 0.24968130467273286,
+     "findings": {
+      "normal": {
+       "n_baseline": 97764,
+       "n_followed": 93585,
+       "interval_crc": 61,
+       "cancer_at_followup": 121,
+       "advanced_adenoma_at_followup": 452,
+       "advanced_neoplasia_pct": 0.6774589944969813,
+       "advanced_neoplasia_se_pct": 0.026814042606728653,
+       "rr_vs_normal": 1.0,
+       "rr_lo": 1.0,
+       "rr_hi": 1.0,
+       "any_adenoma_at_followup_pct": 7.746674650357128,
+       "crc_pct": 0.1944756104076508
+      },
+      "1-2 early adenomas": {
+       "n_baseline": 11228,
+       "n_followed": 10724,
+       "interval_crc": 9,
+       "cancer_at_followup": 20,
+       "advanced_adenoma_at_followup": 211,
+       "advanced_neoplasia_pct": 2.237970906378217,
+       "advanced_neoplasia_se_pct": 0.1428347631677704,
+       "rr_vs_normal": 3.303478032703556,
+       "rr_lo": 2.851313425456432,
+       "rr_hi": 3.8273474305295045,
+       "any_adenoma_at_followup_pct": 25.9636024265049,
+       "crc_pct": 0.27042148452070125
+      },
+      ">=3 early adenomas": {
+       "n_baseline": 1263,
+       "n_followed": 1208,
+       "interval_crc": 10,
+       "cancer_at_followup": 2,
+       "advanced_adenoma_at_followup": 156,
+       "advanced_neoplasia_pct": 13.90728476821192,
+       "advanced_neoplasia_se_pct": 0.9955679546447047,
+       "rr_vs_normal": 20.52860007938663,
+       "rr_lo": 17.487597275788865,
+       "rr_hi": 24.09841755693007,
+       "any_adenoma_at_followup_pct": 83.80634390651085,
+       "crc_pct": 0.9933774834437086
+      },
+      "advanced adenoma": {
+       "n_baseline": 3206,
+       "n_followed": 3066,
+       "interval_crc": 6,
+       "cancer_at_followup": 18,
+       "advanced_adenoma_at_followup": 198,
+       "advanced_neoplasia_pct": 7.240704500978473,
+       "advanced_neoplasia_se_pct": 0.46804009354694764,
+       "rr_vs_normal": 10.68803360763518,
+       "rr_lo": 9.212540973648405,
+       "rr_hi": 12.399843075292118,
+       "any_adenoma_at_followup_pct": 47.745098039215684,
+       "crc_pct": 0.7827788649706457
+      }
+     }
+    },
+    "both": {
+     "examined": 219115,
+     "baseline_prevalence_pct": {
+      "normal": 81.27147844739063,
+      "1-2 early adenomas": 12.963968692239234,
+      ">=3 early adenomas": 1.6306505716176436,
+      "advanced adenoma": 3.849576706295781
+     },
+     "baseline_cancer_or_complication_pct": 0.2843255824567008,
+     "findings": {
+      "normal": {
+       "n_baseline": 178078,
+       "n_followed": 168601,
+       "interval_crc": 119,
+       "cancer_at_followup": 252,
+       "advanced_adenoma_at_followup": 1028,
+       "advanced_neoplasia_pct": 0.8297696929436955,
+       "advanced_neoplasia_se_pct": 0.02209222064076015,
+       "rr_vs_normal": 1.0,
+       "rr_lo": 1.0,
+       "rr_hi": 1.0,
+       "any_adenoma_at_followup_pct": 10.193373772865945,
+       "crc_pct": 0.22004614444754184
+      },
+      "1-2 early adenomas": {
+       "n_baseline": 28406,
+       "n_followed": 26820,
+       "interval_crc": 28,
+       "cancer_at_followup": 46,
+       "advanced_adenoma_at_followup": 549,
+       "advanced_neoplasia_pct": 2.3228933631618194,
+       "advanced_neoplasia_se_pct": 0.09197750891058908,
+       "rr_vs_normal": 2.7994434876515077,
+       "rr_lo": 2.5495053281186317,
+       "rr_hi": 3.0738840802256906,
+       "any_adenoma_at_followup_pct": 31.524335622573904,
+       "crc_pct": 0.2759134973900075
+      },
+      ">=3 early adenomas": {
+       "n_baseline": 3573,
+       "n_followed": 3371,
+       "interval_crc": 14,
+       "cancer_at_followup": 19,
+       "advanced_adenoma_at_followup": 490,
+       "advanced_neoplasia_pct": 15.514684070008899,
+       "advanced_neoplasia_se_pct": 0.6235664033537142,
+       "rr_vs_normal": 18.697578619639533,
+       "rr_lo": 17.011698083237714,
+       "rr_hi": 20.550532023729907,
+       "any_adenoma_at_followup_pct": 82.51414953827822,
+       "crc_pct": 0.9789380005932957
+      },
+      "advanced adenoma": {
+       "n_baseline": 8435,
+       "n_followed": 7957,
+       "interval_crc": 23,
+       "cancer_at_followup": 43,
+       "advanced_adenoma_at_followup": 661,
+       "advanced_neoplasia_pct": 9.136609274852331,
+       "advanced_neoplasia_se_pct": 0.32300728470903817,
+       "rr_vs_normal": 11.011018301282187,
+       "rr_lo": 10.096130154722076,
+       "rr_hi": 12.008811512247071,
+       "any_adenoma_at_followup_pct": 54.78951348626166,
+       "crc_pct": 0.8294583385698128
+      }
+     }
+    }
+   }
+  }
+ }
+}

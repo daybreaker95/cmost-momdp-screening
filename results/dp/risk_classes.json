@@ -1,0 +1,71 @@
+{
+ "cuts": [
+  0.5,
+  0.8,
+  0.95,
+  0.965,
+  0.98
+ ],
+ "rows": [
+  {
+   "risk_class": 0,
+   "share_pct": 50.0,
+   "risk_min": 0.03494091609585723,
+   "risk_max": 0.768700154108859,
+   "risk_mean": 0.24429925621451815,
+   "persons": 965834,
+   "crc_incidence_pct": 1.7789806529900583,
+   "crc_mortality_pct": 0.7369796466059385
+  },
+  {
+   "risk_class": 1,
+   "share_pct": 30.0,
+   "risk_min": 0.7812788839033676,
+   "risk_max": 3.6169798111920985,
+   "risk_mean": 2.1646605162801236,
+   "persons": 578306,
+   "crc_incidence_pct": 4.231669738857975,
+   "crc_mortality_pct": 1.7454427240941648
+  },
+  {
+   "risk_class": 2,
+   "share_pct": 15.0,
+   "risk_min": 3.6229007881785877,
+   "risk_max": 4.237006646569723,
+   "risk_mean": 3.888739159115182,
+   "persons": 290030,
+   "crc_incidence_pct": 6.461745336689308,
+   "crc_mortality_pct": 2.6983415508740474
+  },
+  {
+   "risk_class": 3,
+   "share_pct": 1.4000000000000001,
+   "risk_min": 6.2296053172557775,
+   "risk_max": 18.18519734137211,
+   "risk_mean": 12.21050209143993,
+   "persons": 26990,
+   "crc_incidence_pct": 16.04668395702112,
+   "crc_mortality_pct": 6.746943312337903
+  },
+  {
+   "risk_class": 4,
+   "share_pct": 1.6,
+   "risk_min": 20.177796012058163,
+   "risk_max": 34.125986706860544,
+   "risk_mean": 27.121518261056995,
+   "persons": 30801,
+   "crc_incidence_pct": 29.31398331223012,
+   "crc_mortality_pct": 12.632706730300963
+  },
+  {
+   "risk_class": 5,
+   "share_pct": 2.0,
+   "risk_min": 36.1185853775466,
+   "risk_max": 54.05197341372109,
+   "risk_mean": 45.04576830910825,
+   "persons": 38353,
+   "crc_incidence_pct": 41.61082575026725,
+   "crc_mortality_pct": 18.23064688551091
+  }
+ ]
+}
